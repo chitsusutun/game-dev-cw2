@@ -90,13 +90,13 @@ public class AlleyOpening : MonoBehaviour
         hasPlayed = true;
         LockPlayerMovement();
 
-        // 1. Con's opening monologue
+        // Con's opening monologue
         for (int i = 0; i < conIntroLines.Length; i++)
         {
             yield return ShowDialogueLine("Con", conIntroLines[i]);
         }
 
-        // 2. Worker dashes out of the kitchen door and stops at wallStopPoint
+        // Worker dashes out of the kitchen door and stops at wallStopPoint
         if (workerTransform != null && doorSpawnPoint != null && wallStopPoint != null)
         {
             LockPlayerMovement();
@@ -123,16 +123,16 @@ public class AlleyOpening : MonoBehaviour
             workerTransform.position = targetPos;
         }
 
-        // 3. Worker complains at the wall
+        // Worker complains at the wall
         yield return ShowDialogueLine("Worker", "I hate my job!");
 
-        // 4. Con's thought
+        // Con's thought
         yield return ShowDialogueLine(
             "Con (Thought)",
             "This animal is a worker at this party! I could use this to gain entry to the kitchen."
         );
 
-        // 5. Close dialogue and restore player movement
+        // Close dialogue and restore player movement
         DialogueManager.Instance.Hide();
 
         if (model != null && model.input != null)
