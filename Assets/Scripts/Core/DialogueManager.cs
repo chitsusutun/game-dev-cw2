@@ -11,6 +11,7 @@ using RPGM.UI;
 public class DialogueManager : MonoBehaviour
 {
     public static DialogueManager Instance { get; private set; }
+    public bool IsDialogueOpen => dialoguePanel != null && dialoguePanel.activeSelf;
 
     [Header("UI References")]
     public GameObject dialoguePanel;
@@ -121,6 +122,8 @@ public class DialogueManager : MonoBehaviour
 
         if (model != null && model.input != null)
             model.input.ChangeState(InputController.State.CharacterControl);
+
+        TaskListManager.Instance?.ShowObjectiveText();
     }
 
     void SetupPanel(string speakerName, string message)
@@ -140,6 +143,8 @@ public class DialogueManager : MonoBehaviour
         }
 
         dialoguePanel.SetActive(true);
+        TaskListManager.Instance?.HideObjectiveText();
+
 
         bool hasSpeaker = !string.IsNullOrEmpty(speakerName);
         if (speakerNameBox != null) speakerNameBox.SetActive(hasSpeaker);

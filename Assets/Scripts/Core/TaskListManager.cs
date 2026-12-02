@@ -46,6 +46,10 @@ public class TaskListManager : MonoBehaviour
     {
         if (Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame)
         {
+            // if dialogue is open, they can't open the task menu
+            if (DialogueManager.Instance != null && DialogueManager.Instance.IsDialogueOpen)
+                return;
+
             ToggleTaskMenu();
         }
     }
@@ -86,6 +90,27 @@ public class TaskListManager : MonoBehaviour
                 : objectiveText.gameObject;
 
             container.SetActive(hasText);
+        }
+    }
+
+    public void HideObjectiveText()
+    {
+        if (objectiveContainer != null)
+            objectiveContainer.SetActive(false);
+
+        if (objectiveText != null)
+            objectiveText.gameObject.SetActive(false);
+    }
+
+    public void ShowObjectiveText()
+    {
+        if (objectiveContainer != null)
+            objectiveContainer.SetActive(true);
+
+        if (objectiveText != null)
+        {
+            objectiveText.gameObject.SetActive(true);
+            RefreshTaskText();
         }
     }
 
