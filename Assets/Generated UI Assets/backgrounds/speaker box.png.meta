@@ -1,0 +1,2108 @@
+fileFormatVersion: 2
+guid: 78a3bb2fdec7f4fc8a2c10e34abc22bd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8465391458506551720
+    second: speaker box_0
+  - first:
+      213: -7057579220141545897
+    second: speaker box_1
+  - first:
+      213: 5670822789183182023
+    second: speaker box_2
+  - first:
+      213: 6755897608008156235
+    second: speaker box_3
+  - first:
+      213: 5403679618199872602
+    second: speaker box_4
+  - first:
+      213: 4575795389759920659
+    second: speaker box_5
+  - first:
+      213: 8890677956703081356
+    second: speaker box_6
+  - first:
+      213: 1084682849261851178
+    second: speaker box_7
+  - first:
+      213: 8854497658294484566
+    second: speaker box_8
+  - first:
+      213: -6202969388418458899
+    second: speaker box_9
+  - first:
+      213: -3813420151587701183
+    second: speaker box_10
+  - first:
+      213: 8862767234348967693
+    second: speaker box_11
+  - first:
+      213: -7439193960455471912
+    second: speaker box_12
+  - first:
+      213: -3736402138949554987
+    second: speaker box_13
+  - first:
+      213: 1742429571875728069
+    second: speaker box_14
+  - first:
+      213: -9200077365445893764
+    second: speaker box_15
+  - first:
+      213: 3377876997626462995
+    second: speaker box_16
+  - first:
+      213: 1674434458537739463
+    second: speaker box_17
+  - first:
+      213: 5242551354785980085
+    second: speaker box_18
+  - first:
+      213: 5542892201950833241
+    second: speaker box_19
+  - first:
+      213: -4879396626202246864
+    second: speaker box_20
+  - first:
+      213: 3532638902315025589
+    second: speaker box_21
+  - first:
+      213: 3247628618545045909
+    second: speaker box_22
+  - first:
+      213: -4372967145520534516
+    second: speaker box_23
+  - first:
+      213: 311942306209619422
+    second: speaker box_24
+  - first:
+      213: -898742361978141004
+    second: speaker box_25
+  - first:
+      213: -4471289953453820969
+    second: speaker box_26
+  - first:
+      213: 5084152929564802357
+    second: speaker box_27
+  - first:
+      213: -7263949883048905787
+    second: speaker box_28
+  - first:
+      213: 6561779406807810059
+    second: speaker box_29
+  - first:
+      213: 7272998606965912683
+    second: speaker box_30
+  - first:
+      213: 4275196746939213426
+    second: speaker box_31
+  - first:
+      213: -4803971327680262901
+    second: speaker box_32
+  - first:
+      213: -7839391519434423904
+    second: speaker box_33
+  - first:
+      213: 2107812222401152340
+    second: speaker box_34
+  - first:
+      213: -1482281210198174768
+    second: speaker box_35
+  - first:
+      213: -7419375809129297059
+    second: speaker box_36
+  - first:
+      213: 5796902286586803446
+    second: speaker box_37
+  - first:
+      213: -1945572560584993086
+    second: speaker box_38
+  - first:
+      213: 3603156745492287729
+    second: speaker box_39
+  - first:
+      213: -8203840458892078592
+    second: speaker box_40
+  - first:
+      213: 8325683571571099157
+    second: speaker box_41
+  - first:
+      213: -3111360102357517816
+    second: speaker box_42
+  - first:
+      213: -5392185843909497550
+    second: speaker box_43
+  - first:
+      213: -2952300185373512360
+    second: speaker box_44
+  - first:
+      213: 6814562303927480176
+    second: speaker box_45
+  - first:
+      213: 4265274186260253756
+    second: speaker box_46
+  - first:
+      213: -7192554595341733761
+    second: speaker box_47
+  - first:
+      213: 7424178098886962153
+    second: speaker box_48
+  - first:
+      213: -5137072007154077686
+    second: speaker box_49
+  - first:
+      213: -2869709017191321223
+    second: speaker box_50
+  - first:
+      213: -598446187320548527
+    second: speaker box_51
+  - first:
+      213: 8699251299055086052
+    second: speaker box_52
+  - first:
+      213: -3303893124103467898
+    second: speaker box_53
+  - first:
+      213: 448079357940755560
+    second: speaker box_54
+  - first:
+      213: -77204434196894018
+    second: speaker box_55
+  - first:
+      213: -7754877037393826434
+    second: speaker box_56
+  - first:
+      213: 4700913090151835644
+    second: speaker box_57
+  - first:
+      213: 9001534714727210938
+    second: speaker box_58
+  - first:
+      213: 8853583386679699793
+    second: speaker box_59
+  - first:
+      213: 703840839940360792
+    second: speaker box_60
+  - first:
+      213: -6297848318635099427
+    second: speaker box_61
+  - first:
+      213: -6243969564041102619
+    second: speaker box_62
+  - first:
+      213: -8538668435271904142
+    second: speaker box_63
+  - first:
+      213: -2239243939071702304
+    second: speaker box_64
+  - first:
+      213: 9214112646057112702
+    second: speaker box_65
+  - first:
+      213: -3748555698175679946
+    second: speaker box_66
+  - first:
+      213: 1652106996262643733
+    second: speaker box_67
+  - first:
+      213: 3671125137470526408
+    second: speaker box_68
+  - first:
+      213: -3604773175174532294
+    second: speaker box_69
+  - first:
+      213: -2092129811975682204
+    second: speaker box_70
+  - first:
+      213: 3685831664729163864
+    second: speaker box_71
+  - first:
+      213: 7857469895471308788
+    second: speaker box_72
+  - first:
+      213: -9017145022224955094
+    second: speaker box_73
+  - first:
+      213: 6344286301965455102
+    second: speaker box_74
+  - first:
+      213: 354889676882887947
+    second: speaker box_75
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: speaker box_0
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 578
+        width: 118
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a1b8e01eac1b7570800000000000000
+      internalID: 8465391458506551720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_1
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 674
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 756e84987117e0e90800000000000000
+      internalID: -7057579220141545897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_2
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 584
+        width: 57
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c4147d084fc2be40800000000000000
+      internalID: 5670822789183182023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_3
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 642
+        width: 33
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b44cc388415c1cd50800000000000000
+      internalID: 6755897608008156235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_4
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 681
+        width: 50
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5462da9bf9bdfa40800000000000000
+      internalID: 5403679618199872602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_5
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 577
+        width: 118
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a9283d9ad708f30800000000000000
+      internalID: 4575795389759920659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_6
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 651
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c83dead2f78026b70800000000000000
+      internalID: 8890677956703081356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_7
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 644
+        width: 80
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a221634fd419d0f00800000000000000
+      internalID: 1084682849261851178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_8
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 566
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ebb2305be71ea70800000000000000
+      internalID: 8854497658294484566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_9
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 673
+        width: 47
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dea12bab430aae9a0800000000000000
+      internalID: -6202969388418458899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_10
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 645
+        width: 43
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e7c459392041bc0800000000000000
+      internalID: -3813420151587701183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_11
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 635
+        width: 168
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07675ab7dfdefa70800000000000000
+      internalID: 8862767234348967693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_12
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 572
+        width: 40
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dcf1dbe18ca2c890800000000000000
+      internalID: -7439193960455471912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_13
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 570
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dce6e90d02a52cc0800000000000000
+      internalID: -3736402138949554987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_14
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 566
+        width: 190
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cae9cdb67a5e2810800000000000000
+      internalID: 1742429571875728069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_15
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 667
+        width: 72
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c716c765162c25080800000000000000
+      internalID: -9200077365445893764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_16
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 662
+        width: 75
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3130d7a8b31a0ee20800000000000000
+      internalID: 3377876997626462995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_17
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 642
+        width: 112
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c4c0dcb449cc3710800000000000000
+      internalID: 1674434458537739463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_18
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 659
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bed2c25ea841c840800000000000000
+      internalID: 5242551354785980085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_19
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 659
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95aef85171f4cec40800000000000000
+      internalID: 5542892201950833241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_20
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 659
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 031c9f0ee96e84cb0800000000000000
+      internalID: -4879396626202246864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_21
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 616
+        width: 41
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b4863c6d54760130800000000000000
+      internalID: 3532638902315025589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_22
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 678
+        width: 43
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59125ca9505e11d20800000000000000
+      internalID: 3247628618545045909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_23
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 657
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0c6bc4dc891053c0800000000000000
+      internalID: -4372967145520534516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_24
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 650
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edd5a00ffdd345400800000000000000
+      internalID: 311942306209619422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_25
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 642
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b682b165960783f0800000000000000
+      internalID: -898742361978141004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_26
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 628
+        width: 79
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d3bc9c2a79c2f1c0800000000000000
+      internalID: -4471289953453820969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_27
+      rect:
+        serializedVersion: 2
+        x: 1565
+        y: 626
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53db876072a8e8640800000000000000
+      internalID: 5084152929564802357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_28
+      rect:
+        serializedVersion: 2
+        x: 1607
+        y: 610
+        width: 112
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c331a24114413b90800000000000000
+      internalID: -7263949883048905787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_29
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 576
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b00c04dca9f101b50800000000000000
+      internalID: 6561779406807810059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_30
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 691
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b643d14f2b1eee460800000000000000
+      internalID: 7272998606965912683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_31
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 577
+        width: 260
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 276a7365acc845b30800000000000000
+      internalID: 4275196746939213426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_32
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 597
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0dc47ea78dd45db0800000000000000
+      internalID: -4803971327680262901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_33
+      rect:
+        serializedVersion: 2
+        x: 1804
+        y: 645
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a1c6eca2f2e43390800000000000000
+      internalID: -7839391519434423904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_34
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 584
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45582717c04704d10800000000000000
+      internalID: 2107812222401152340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_35
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 0
+        width: 2101
+        height: 581
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3d6e0c711ed6be0800000000000000
+      internalID: -1482281210198174768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_36
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 562
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5bc8b9d205190990800000000000000
+      internalID: -7419375809129297059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_37
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 556
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f4f7a59aebb27050800000000000000
+      internalID: 5796902286586803446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_38
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 568
+        width: 39
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c695917010fff4e0800000000000000
+      internalID: -1945572560584993086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_39
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 554
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f0de1d38fbf00230800000000000000
+      internalID: 3603156745492287729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_40
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 563
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00292c5819a162e80800000000000000
+      internalID: -8203840458892078592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_41
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 549
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5160dc3d815ca8370800000000000000
+      internalID: 8325683571571099157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_42
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 553
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a38aab87a32d4d0800000000000000
+      internalID: -3111360102357517816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_43
+      rect:
+        serializedVersion: 2
+        x: 1963
+        y: 564
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23d62e24b8b1b25b0800000000000000
+      internalID: -5392185843909497550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_44
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 555
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ded749f925707d0800000000000000
+      internalID: -2952300185373512360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_45
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 554
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07f6d517f40329e50800000000000000
+      internalID: 6814562303927480176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_46
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 554
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c8fa5264c413b30800000000000000
+      internalID: 4265274186260253756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_47
+      rect:
+        serializedVersion: 2
+        x: 1931
+        y: 547
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f707d0d04b9ee2c90800000000000000
+      internalID: -7192554595341733761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_48
+      rect:
+        serializedVersion: 2
+        x: 1939
+        y: 546
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb646d55aaf70760800000000000000
+      internalID: 7424178098886962153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_49
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 482
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a007af31a3475b8b0800000000000000
+      internalID: -5137072007154077686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_50
+      rect:
+        serializedVersion: 2
+        x: 2083
+        y: 418
+        width: 38
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 971739d6adebc28d0800000000000000
+      internalID: -2869709017191321223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_51
+      rect:
+        serializedVersion: 2
+        x: 2087
+        y: 407
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15362930d54e1b7f0800000000000000
+      internalID: -598446187320548527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_52
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 122
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e9a80447f2f9b870800000000000000
+      internalID: 8699251299055086052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_53
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 144
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c05f955b63622d0800000000000000
+      internalID: -3303893124103467898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_54
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 136
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c6e315dc5e73600800000000000000
+      internalID: 448079357940755560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_55
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 118
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebeeb94e9f6bdeef0800000000000000
+      internalID: -77204434196894018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_56
+      rect:
+        serializedVersion: 2
+        x: 1790
+        y: 106
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7dae4deb64216490800000000000000
+      internalID: -7754877037393826434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_57
+      rect:
+        serializedVersion: 2
+        x: 1902
+        y: 114
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf7eb7a8c8ffc3140800000000000000
+      internalID: 4700913090151835644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_58
+      rect:
+        serializedVersion: 2
+        x: 1914
+        y: 114
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abf99a08120ebec70800000000000000
+      internalID: 9001534714727210938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_59
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 99
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 159e7509e2f3eda70800000000000000
+      internalID: 8853583386679699793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_60
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 98
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ace0bc38b84c900800000000000000
+      internalID: 703840839940360792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_61
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 103
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddab676525c8998a0800000000000000
+      internalID: -6297848318635099427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_62
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 93
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eabaf273c6f859a0800000000000000
+      internalID: -6243969564041102619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_63
+      rect:
+        serializedVersion: 2
+        x: 1892
+        y: 99
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27417c44c4e808980800000000000000
+      internalID: -8538668435271904142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_64
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 73
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea4f2e508b9ce0e0800000000000000
+      internalID: -2239243939071702304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_65
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 81
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e743ba412aa1fdf70800000000000000
+      internalID: 9214112646057112702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_66
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 82
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 632e87504747afbc0800000000000000
+      internalID: -3748555698175679946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_67
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 81
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5182c235f867de610800000000000000
+      internalID: 1652106996262643733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_68
+      rect:
+        serializedVersion: 2
+        x: 1738
+        y: 80
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c310f0bcd472f230800000000000000
+      internalID: 3671125137470526408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_69
+      rect:
+        serializedVersion: 2
+        x: 1743
+        y: 65
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a337dd565e549fdc0800000000000000
+      internalID: -3604773175174532294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_70
+      rect:
+        serializedVersion: 2
+        x: 1754
+        y: 79
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4674f25450347f2e0800000000000000
+      internalID: -2092129811975682204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_71
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 63
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8588116ee54b62330800000000000000
+      internalID: 3685831664729163864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_72
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 67
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ff94e04d375b0d60800000000000000
+      internalID: 7857469895471308788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_73
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 55
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29891e806aacd280800000000000000
+      internalID: -9017145022224955094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_74
+      rect:
+        serializedVersion: 2
+        x: 1842
+        y: 34
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efe070637ce6b0850800000000000000
+      internalID: 6344286301965455102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: speaker box_75
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 17
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b05ce05e742dce400800000000000000
+      internalID: 354889676882887947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      speaker box_0: 8465391458506551720
+      speaker box_1: -7057579220141545897
+      speaker box_10: -3813420151587701183
+      speaker box_11: 8862767234348967693
+      speaker box_12: -7439193960455471912
+      speaker box_13: -3736402138949554987
+      speaker box_14: 1742429571875728069
+      speaker box_15: -9200077365445893764
+      speaker box_16: 3377876997626462995
+      speaker box_17: 1674434458537739463
+      speaker box_18: 5242551354785980085
+      speaker box_19: 5542892201950833241
+      speaker box_2: 5670822789183182023
+      speaker box_20: -4879396626202246864
+      speaker box_21: 3532638902315025589
+      speaker box_22: 3247628618545045909
+      speaker box_23: -4372967145520534516
+      speaker box_24: 311942306209619422
+      speaker box_25: -898742361978141004
+      speaker box_26: -4471289953453820969
+      speaker box_27: 5084152929564802357
+      speaker box_28: -7263949883048905787
+      speaker box_29: 6561779406807810059
+      speaker box_3: 6755897608008156235
+      speaker box_30: 7272998606965912683
+      speaker box_31: 4275196746939213426
+      speaker box_32: -4803971327680262901
+      speaker box_33: -7839391519434423904
+      speaker box_34: 2107812222401152340
+      speaker box_35: -1482281210198174768
+      speaker box_36: -7419375809129297059
+      speaker box_37: 5796902286586803446
+      speaker box_38: -1945572560584993086
+      speaker box_39: 3603156745492287729
+      speaker box_4: 5403679618199872602
+      speaker box_40: -8203840458892078592
+      speaker box_41: 8325683571571099157
+      speaker box_42: -3111360102357517816
+      speaker box_43: -5392185843909497550
+      speaker box_44: -2952300185373512360
+      speaker box_45: 6814562303927480176
+      speaker box_46: 4265274186260253756
+      speaker box_47: -7192554595341733761
+      speaker box_48: 7424178098886962153
+      speaker box_49: -5137072007154077686
+      speaker box_5: 4575795389759920659
+      speaker box_50: -2869709017191321223
+      speaker box_51: -598446187320548527
+      speaker box_52: 8699251299055086052
+      speaker box_53: -3303893124103467898
+      speaker box_54: 448079357940755560
+      speaker box_55: -77204434196894018
+      speaker box_56: -7754877037393826434
+      speaker box_57: 4700913090151835644
+      speaker box_58: 9001534714727210938
+      speaker box_59: 8853583386679699793
+      speaker box_6: 8890677956703081356
+      speaker box_60: 703840839940360792
+      speaker box_61: -6297848318635099427
+      speaker box_62: -6243969564041102619
+      speaker box_63: -8538668435271904142
+      speaker box_64: -2239243939071702304
+      speaker box_65: 9214112646057112702
+      speaker box_66: -3748555698175679946
+      speaker box_67: 1652106996262643733
+      speaker box_68: 3671125137470526408
+      speaker box_69: -3604773175174532294
+      speaker box_7: 1084682849261851178
+      speaker box_70: -2092129811975682204
+      speaker box_71: 3685831664729163864
+      speaker box_72: 7857469895471308788
+      speaker box_73: -9017145022224955094
+      speaker box_74: 6344286301965455102
+      speaker box_75: 354889676882887947
+      speaker box_8: 8854497658294484566
+      speaker box_9: -6202969388418458899
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

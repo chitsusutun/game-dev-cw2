@@ -1,0 +1,2836 @@
+fileFormatVersion: 2
+guid: d93efab7e4a2d43c2b4199610c7d2e99
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1039426250727796027
+    second: choice button bg_0
+  - first:
+      213: 8956292392573675076
+    second: choice button bg_1
+  - first:
+      213: -7305533716690669993
+    second: choice button bg_2
+  - first:
+      213: 8467872716051636639
+    second: choice button bg_3
+  - first:
+      213: 395200195061642022
+    second: choice button bg_4
+  - first:
+      213: 5146204953322640602
+    second: choice button bg_5
+  - first:
+      213: -431624931378879063
+    second: choice button bg_6
+  - first:
+      213: 1320635695188460216
+    second: choice button bg_7
+  - first:
+      213: -3683829756923231458
+    second: choice button bg_8
+  - first:
+      213: -3180185609991824878
+    second: choice button bg_9
+  - first:
+      213: 5630700318716534666
+    second: choice button bg_10
+  - first:
+      213: -2175973215050486906
+    second: choice button bg_11
+  - first:
+      213: 4327196357900151350
+    second: choice button bg_12
+  - first:
+      213: -2197894316896083077
+    second: choice button bg_13
+  - first:
+      213: -1424190684650090609
+    second: choice button bg_14
+  - first:
+      213: 8863614710823185764
+    second: choice button bg_15
+  - first:
+      213: 5467336641848109222
+    second: choice button bg_16
+  - first:
+      213: -2152022657395544428
+    second: choice button bg_17
+  - first:
+      213: 4335080499262761958
+    second: choice button bg_18
+  - first:
+      213: -7800365591870678593
+    second: choice button bg_19
+  - first:
+      213: -8752632651416345770
+    second: choice button bg_20
+  - first:
+      213: 1976318604494651166
+    second: choice button bg_21
+  - first:
+      213: 8459591997642598591
+    second: choice button bg_22
+  - first:
+      213: 3027916963224298007
+    second: choice button bg_23
+  - first:
+      213: 5869562554358826860
+    second: choice button bg_24
+  - first:
+      213: 7769380701363498805
+    second: choice button bg_25
+  - first:
+      213: 4196770605975278819
+    second: choice button bg_26
+  - first:
+      213: -111752651142588465
+    second: choice button bg_27
+  - first:
+      213: 2312722590113057935
+    second: choice button bg_28
+  - first:
+      213: 7931336368337092133
+    second: choice button bg_29
+  - first:
+      213: -4757659465270869293
+    second: choice button bg_30
+  - first:
+      213: -4020537349141257755
+    second: choice button bg_31
+  - first:
+      213: -5632352757511286862
+    second: choice button bg_32
+  - first:
+      213: 2602862271135184625
+    second: choice button bg_33
+  - first:
+      213: 6418255736912191369
+    second: choice button bg_34
+  - first:
+      213: -2418231213862637615
+    second: choice button bg_35
+  - first:
+      213: -5064117168245930317
+    second: choice button bg_36
+  - first:
+      213: 1106071903964378495
+    second: choice button bg_37
+  - first:
+      213: -8893742479652665593
+    second: choice button bg_38
+  - first:
+      213: 5267377487133019622
+    second: choice button bg_39
+  - first:
+      213: 4650721882544708314
+    second: choice button bg_40
+  - first:
+      213: 8257593626069706317
+    second: choice button bg_41
+  - first:
+      213: -2414528398151095123
+    second: choice button bg_42
+  - first:
+      213: -6265471484408655328
+    second: choice button bg_43
+  - first:
+      213: 6551972068343568024
+    second: choice button bg_44
+  - first:
+      213: -7204778426681309227
+    second: choice button bg_45
+  - first:
+      213: 8857433203958073710
+    second: choice button bg_46
+  - first:
+      213: -3632538730898323716
+    second: choice button bg_47
+  - first:
+      213: 8002964592944459942
+    second: choice button bg_48
+  - first:
+      213: -1905920883679727728
+    second: choice button bg_49
+  - first:
+      213: -9132071188456861411
+    second: choice button bg_50
+  - first:
+      213: -2473619794375632853
+    second: choice button bg_51
+  - first:
+      213: -8590869588747243924
+    second: choice button bg_52
+  - first:
+      213: -4704886804845495743
+    second: choice button bg_53
+  - first:
+      213: -283448676524068043
+    second: choice button bg_54
+  - first:
+      213: -1852497725770739151
+    second: choice button bg_55
+  - first:
+      213: 8963527845218647260
+    second: choice button bg_56
+  - first:
+      213: -359481090523619518
+    second: choice button bg_57
+  - first:
+      213: -3037558218334283367
+    second: choice button bg_58
+  - first:
+      213: -8985562889788119951
+    second: choice button bg_59
+  - first:
+      213: 6741928228375554766
+    second: choice button bg_60
+  - first:
+      213: 5419428735218346239
+    second: choice button bg_61
+  - first:
+      213: 5272488577214385209
+    second: choice button bg_62
+  - first:
+      213: -8554803830394914144
+    second: choice button bg_63
+  - first:
+      213: 5103080466190897674
+    second: choice button bg_64
+  - first:
+      213: 8042597166632374656
+    second: choice button bg_65
+  - first:
+      213: -3609539820254410461
+    second: choice button bg_66
+  - first:
+      213: 5680697033996833357
+    second: choice button bg_67
+  - first:
+      213: -8913400699098975182
+    second: choice button bg_68
+  - first:
+      213: 4678570658989858184
+    second: choice button bg_69
+  - first:
+      213: -1121720919172558420
+    second: choice button bg_70
+  - first:
+      213: -2325332222711914607
+    second: choice button bg_71
+  - first:
+      213: -1149317379711015114
+    second: choice button bg_72
+  - first:
+      213: -855662422796103338
+    second: choice button bg_73
+  - first:
+      213: 7729995679172468542
+    second: choice button bg_74
+  - first:
+      213: -1372099891376629776
+    second: choice button bg_75
+  - first:
+      213: -91610500545539304
+    second: choice button bg_76
+  - first:
+      213: 5449397417307034522
+    second: choice button bg_77
+  - first:
+      213: 2774043152199472605
+    second: choice button bg_78
+  - first:
+      213: -5480369979237441006
+    second: choice button bg_79
+  - first:
+      213: -3844852591014602413
+    second: choice button bg_80
+  - first:
+      213: 5807644285846498011
+    second: choice button bg_81
+  - first:
+      213: 7089305844247515207
+    second: choice button bg_82
+  - first:
+      213: -2916962440197089742
+    second: choice button bg_83
+  - first:
+      213: -1713868992551840536
+    second: choice button bg_84
+  - first:
+      213: -916682526335602580
+    second: choice button bg_85
+  - first:
+      213: -3401812968971044699
+    second: choice button bg_86
+  - first:
+      213: 7576302498446461539
+    second: choice button bg_87
+  - first:
+      213: 3659338318617807981
+    second: choice button bg_88
+  - first:
+      213: -6272417315548681076
+    second: choice button bg_89
+  - first:
+      213: 3910762790771649483
+    second: choice button bg_90
+  - first:
+      213: -6360386796747697007
+    second: choice button bg_91
+  - first:
+      213: 4761486761946712614
+    second: choice button bg_92
+  - first:
+      213: -2782353704292441551
+    second: choice button bg_93
+  - first:
+      213: 9120774046426411645
+    second: choice button bg_94
+  - first:
+      213: 933421902591045215
+    second: choice button bg_95
+  - first:
+      213: -8273440161386147508
+    second: choice button bg_96
+  - first:
+      213: 2399294649011763067
+    second: choice button bg_97
+  - first:
+      213: 3583800474837670299
+    second: choice button bg_98
+  - first:
+      213: 5481369189429618144
+    second: choice button bg_99
+  - first:
+      213: -2285003669025193892
+    second: choice button bg_100
+  - first:
+      213: -2051201462666432974
+    second: choice button bg_101
+  - first:
+      213: -8459004693883213302
+    second: choice button bg_102
+  - first:
+      213: -4563347272055146742
+    second: choice button bg_103
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: choice button bg_0
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 633
+        width: 22
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3da8dcfaa8cc6e00800000000000000
+      internalID: 1039426250727796027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_1
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 675
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44623e38a742b4c70800000000000000
+      internalID: 8956292392573675076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_2
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 632
+        width: 43
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75e63028ac78d9a90800000000000000
+      internalID: -7305533716690669993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_3
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 657
+        width: 48
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f91ea7bde5de38570800000000000000
+      internalID: 8467872716051636639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_4
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 657
+        width: 60
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62370d9cb780c7500800000000000000
+      internalID: 395200195061642022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_5
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 661
+        width: 42
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad4d628a32efa6740800000000000000
+      internalID: 5146204953322640602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_6
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 661
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5a5f8696f820af0800000000000000
+      internalID: -431624931378879063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_7
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 680
+        width: 46
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b2c861fa27d35210800000000000000
+      internalID: 1320635695188460216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_8
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 659
+        width: 57
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13c3959a5860ecc0800000000000000
+      internalID: -3683829756923231458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_9
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 675
+        width: 60
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21ad0ac7906bdd3d0800000000000000
+      internalID: -3180185609991824878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_10
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 665
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f17cd6b14442e40800000000000000
+      internalID: 5630700318716534666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_11
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 665
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ba624c3e36dc1e0800000000000000
+      internalID: -2175973215050486906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_12
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 691
+        width: 41
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63aa00a392a4d0c30800000000000000
+      internalID: 4327196357900151350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_13
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 669
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b732f8383c28f71e0800000000000000
+      internalID: -2197894316896083077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_14
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 665
+        width: 36
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8fc2053e124c3ce0800000000000000
+      internalID: -1424190684650090609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_15
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 691
+        width: 85
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46dea883e92e10b70800000000000000
+      internalID: 8863614710823185764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_16
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 667
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a865d465b1efdb40800000000000000
+      internalID: 5467336641848109222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_17
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 624
+        width: 96
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49ea8558bca7222e0800000000000000
+      internalID: -2152022657395544428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_18
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 643
+        width: 43
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eba74feebc492c30800000000000000
+      internalID: 4335080499262761958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_19
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 668
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb95e5282d88fb390800000000000000
+      internalID: -7800365591870678593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_20
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 618
+        width: 88
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 653e7da1af6688680800000000000000
+      internalID: -8752632651416345770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_21
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 608
+        width: 105
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1f36efbc4b4d6b10800000000000000
+      internalID: 1976318604494651166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_22
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 677
+        width: 40
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb8693cd912866570800000000000000
+      internalID: 8459591997642598591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_23
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 675
+        width: 13
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7122d5a7f62550a20800000000000000
+      internalID: 3027916963224298007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_24
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 675
+        width: 22
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c670e7f7b00e47150800000000000000
+      internalID: 5869562554358826860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_25
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 681
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53feb8d759262db60800000000000000
+      internalID: 7769380701363498805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_26
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 687
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e415f471aced3a30800000000000000
+      internalID: 4196770605975278819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_27
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 641
+        width: 40
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc710fd4e89f27ef0800000000000000
+      internalID: -111752651142588465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_28
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 659
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8cc5bf31f0781020800000000000000
+      internalID: 2312722590113057935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_29
+      rect:
+        serializedVersion: 2
+        x: 1737
+        y: 665
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e7edca764c11e60800000000000000
+      internalID: 7931336368337092133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_30
+      rect:
+        serializedVersion: 2
+        x: 1739
+        y: 689
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d2414a6ce569fdb0800000000000000
+      internalID: -4757659465270869293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_31
+      rect:
+        serializedVersion: 2
+        x: 1774
+        y: 626
+        width: 37
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e1ae3a259e2438c0800000000000000
+      internalID: -4020537349141257755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_32
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 677
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf09de220dd5d1b0800000000000000
+      internalID: -5632352757511286862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_33
+      rect:
+        serializedVersion: 2
+        x: 1910
+        y: 644
+        width: 90
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f6774ee1793f1420800000000000000
+      internalID: 2602862271135184625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_34
+      rect:
+        serializedVersion: 2
+        x: 1995
+        y: 665
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f934c5699321950800000000000000
+      internalID: 6418255736912191369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_35
+      rect:
+        serializedVersion: 2
+        x: 2063
+        y: 648
+        width: 94
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dfa4f8f587b07ed0800000000000000
+      internalID: -2418231213862637615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_36
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 620
+        width: 46
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b68ebd2444a8b9b0800000000000000
+      internalID: -5064117168245930317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_37
+      rect:
+        serializedVersion: 2
+        x: 2027
+        y: 662
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7536d3598e895f00800000000000000
+      internalID: 1106071903964378495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_38
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 642
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7074088f554139480800000000000000
+      internalID: -8893742479652665593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_39
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 613
+        width: 83
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed0472baeb791940800000000000000
+      internalID: 5267377487133019622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_40
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 628
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ada963e59eeaa8040800000000000000
+      internalID: 4650721882544708314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_41
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 632
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d462a6df6add89270800000000000000
+      internalID: 8257593626069706317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_42
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 626
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac6c10f63fdd7ed0800000000000000
+      internalID: -2414528398151095123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_43
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 634
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0229b7d71e29c09a0800000000000000
+      internalID: -6265471484408655328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_44
+      rect:
+        serializedVersion: 2
+        x: 1856
+        y: 634
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89656efd1e74dea50800000000000000
+      internalID: 6551972068343568024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_45
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 633
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d74348813c730c90800000000000000
+      internalID: -7204778426681309227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_46
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 608
+        width: 54
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e69cbaff19cebea70800000000000000
+      internalID: 8857433203958073710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_47
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 618
+        width: 41
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf605ff2541a69dc0800000000000000
+      internalID: -3632538730898323716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_48
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 626
+        width: 42
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a0bb7055ed301f60800000000000000
+      internalID: 8002964592944459942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_49
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 616
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09f6546ed0fcc85e0800000000000000
+      internalID: -1905920883679727728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_50
+      rect:
+        serializedVersion: 2
+        x: 1941
+        y: 616
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d11137c43ad544180800000000000000
+      internalID: -9132071188456861411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_51
+      rect:
+        serializedVersion: 2
+        x: 2051
+        y: 622
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b289dde17efebadd0800000000000000
+      internalID: -2473619794375632853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_52
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 602
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ea30b10a917c880800000000000000
+      internalID: -8590869588747243924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_53
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 610
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14af2c8e062e4beb0800000000000000
+      internalID: -4704886804845495743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_54
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 611
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5337ab33eecf01cf0800000000000000
+      internalID: -283448676524068043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_55
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 615
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1325734222b9a46e0800000000000000
+      internalID: -1852497725770739151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_56
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 618
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdc749c9519d46c70800000000000000
+      internalID: 8963527845218647260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_57
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 614
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f9edf4addd20bf0800000000000000
+      internalID: -359481090523619518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_58
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 596
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 999dd93e4ec68d5d0800000000000000
+      internalID: -3037558218334283367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_59
+      rect:
+        serializedVersion: 2
+        x: 1854
+        y: 596
+        width: 68
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1742f37c82edc4380800000000000000
+      internalID: -8985562889788119951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_60
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 568
+        width: 1941
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecae081e004209d50800000000000000
+      internalID: 6741928228375554766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_61
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 602
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff8eb38a8bda53b40800000000000000
+      internalID: 5419428735218346239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_62
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 594
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93c0b271d64ab2940800000000000000
+      internalID: 5272488577214385209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_63
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 594
+        width: 31
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aaf826dd3b374980800000000000000
+      internalID: -8554803830394914144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_64
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 594
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a021b8f85a8c1d640800000000000000
+      internalID: 5103080466190897674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_65
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 601
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0819fa4f28b0d9f60800000000000000
+      internalID: 8042597166632374656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_66
+      rect:
+        serializedVersion: 2
+        x: 1778
+        y: 596
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 329cb1b58a658edc0800000000000000
+      internalID: -3609539820254410461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_67
+      rect:
+        serializedVersion: 2
+        x: 1801
+        y: 600
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d421ff3dad3e5de40800000000000000
+      internalID: 5680697033996833357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_68
+      rect:
+        serializedVersion: 2
+        x: 1906
+        y: 596
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 234bc751a4d3d4480800000000000000
+      internalID: -8913400699098975182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_69
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 581
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88dd7a9e93f9de040800000000000000
+      internalID: 4678570658989858184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_70
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 2130
+        height: 571
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca1589364c8de60f0800000000000000
+      internalID: -1121720919172558420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_71
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 53
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f9c70e9a2cabfd0800000000000000
+      internalID: -2325332222711914607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_72
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 24
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6376428beedcc00f0800000000000000
+      internalID: -1149317379711015114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_73
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 47
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65196995f831024f0800000000000000
+      internalID: -855662422796103338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_74
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 90
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f116c6d16764b60800000000000000
+      internalID: 7729995679172468542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_75
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 24
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f7d4222b6255fce0800000000000000
+      internalID: -1372099891376629776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_76
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 79
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81399413cb88abef0800000000000000
+      internalID: -91610500545539304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_77
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 111
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a935482341620ab40800000000000000
+      internalID: 5449397417307034522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_78
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 81
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd55476ac816f7620800000000000000
+      internalID: 2774043152199472605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_79
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 72
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21266d54a80d1f3b0800000000000000
+      internalID: -5480369979237441006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_80
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 71
+        width: 21
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35995da70f654aac0800000000000000
+      internalID: -3844852591014602413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_81
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 62
+        width: 43
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda25bf25b5e89050800000000000000
+      internalID: 5807644285846498011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_82
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 73
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7405976ca16426260800000000000000
+      internalID: 7089305844247515207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_83
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 74
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23655e88d1ed487d0800000000000000
+      internalID: -2916962440197089742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_84
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 65
+        width: 41
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e414635b3d1738e0800000000000000
+      internalID: -1713868992551840536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_85
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 47
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6075fd591a4743f0800000000000000
+      internalID: -916682526335602580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_86
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 85
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a8f928d0255ac0d0800000000000000
+      internalID: -3401812968971044699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_87
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 72
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36a4eca3bfe642960800000000000000
+      internalID: 7576302498446461539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_88
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 23
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6c803210d498c230800000000000000
+      internalID: 3659338318617807981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_89
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 71
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8c26b72fa5e3f8a0800000000000000
+      internalID: -6272417315548681076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_90
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 75
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb62c0c902d54630800000000000000
+      internalID: 3910762790771649483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_91
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 25
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 194d4c938ed5bb7a0800000000000000
+      internalID: -6360386796747697007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_92
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 80
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62a0f888bf2341240800000000000000
+      internalID: 4761486761946712614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_93
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 77
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13228282c081369d0800000000000000
+      internalID: -2782353704292441551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_94
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 85
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7239d9dbaf739e70800000000000000
+      internalID: 9120774046426411645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_95
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 72
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5e2281664e24fc00800000000000000
+      internalID: 933421902591045215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_96
+      rect:
+        serializedVersion: 2
+        x: 1753
+        y: 64
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c41d02ef106de2d80800000000000000
+      internalID: -8273440161386147508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_97
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 71
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7777d175c10c4120800000000000000
+      internalID: 2399294649011763067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_98
+      rect:
+        serializedVersion: 2
+        x: 1882
+        y: 24
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9953984b873cb130800000000000000
+      internalID: 3583800474837670299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_99
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 76
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e529ba7c3cb11c40800000000000000
+      internalID: 5481369189429618144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_100
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 73
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c500a4df4490a40e0800000000000000
+      internalID: -2285003669025193892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_101
+      rect:
+        serializedVersion: 2
+        x: 1896
+        y: 71
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e610f232ba883e0800000000000000
+      internalID: -2051201462666432974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_102
+      rect:
+        serializedVersion: 2
+        x: 1987
+        y: 32
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0aaab37c049b9a80800000000000000
+      internalID: -8459004693883213302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: choice button bg_103
+      rect:
+        serializedVersion: 2
+        x: 2114
+        y: 65
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a07b76e65dbbba0c0800000000000000
+      internalID: -4563347272055146742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      choice button bg_0: 1039426250727796027
+      choice button bg_1: 8956292392573675076
+      choice button bg_10: 5630700318716534666
+      choice button bg_100: -2285003669025193892
+      choice button bg_101: -2051201462666432974
+      choice button bg_102: -8459004693883213302
+      choice button bg_103: -4563347272055146742
+      choice button bg_11: -2175973215050486906
+      choice button bg_12: 4327196357900151350
+      choice button bg_13: -2197894316896083077
+      choice button bg_14: -1424190684650090609
+      choice button bg_15: 8863614710823185764
+      choice button bg_16: 5467336641848109222
+      choice button bg_17: -2152022657395544428
+      choice button bg_18: 4335080499262761958
+      choice button bg_19: -7800365591870678593
+      choice button bg_2: -7305533716690669993
+      choice button bg_20: -8752632651416345770
+      choice button bg_21: 1976318604494651166
+      choice button bg_22: 8459591997642598591
+      choice button bg_23: 3027916963224298007
+      choice button bg_24: 5869562554358826860
+      choice button bg_25: 7769380701363498805
+      choice button bg_26: 4196770605975278819
+      choice button bg_27: -111752651142588465
+      choice button bg_28: 2312722590113057935
+      choice button bg_29: 7931336368337092133
+      choice button bg_3: 8467872716051636639
+      choice button bg_30: -4757659465270869293
+      choice button bg_31: -4020537349141257755
+      choice button bg_32: -5632352757511286862
+      choice button bg_33: 2602862271135184625
+      choice button bg_34: 6418255736912191369
+      choice button bg_35: -2418231213862637615
+      choice button bg_36: -5064117168245930317
+      choice button bg_37: 1106071903964378495
+      choice button bg_38: -8893742479652665593
+      choice button bg_39: 5267377487133019622
+      choice button bg_4: 395200195061642022
+      choice button bg_40: 4650721882544708314
+      choice button bg_41: 8257593626069706317
+      choice button bg_42: -2414528398151095123
+      choice button bg_43: -6265471484408655328
+      choice button bg_44: 6551972068343568024
+      choice button bg_45: -7204778426681309227
+      choice button bg_46: 8857433203958073710
+      choice button bg_47: -3632538730898323716
+      choice button bg_48: 8002964592944459942
+      choice button bg_49: -1905920883679727728
+      choice button bg_5: 5146204953322640602
+      choice button bg_50: -9132071188456861411
+      choice button bg_51: -2473619794375632853
+      choice button bg_52: -8590869588747243924
+      choice button bg_53: -4704886804845495743
+      choice button bg_54: -283448676524068043
+      choice button bg_55: -1852497725770739151
+      choice button bg_56: 8963527845218647260
+      choice button bg_57: -359481090523619518
+      choice button bg_58: -3037558218334283367
+      choice button bg_59: -8985562889788119951
+      choice button bg_6: -431624931378879063
+      choice button bg_60: 6741928228375554766
+      choice button bg_61: 5419428735218346239
+      choice button bg_62: 5272488577214385209
+      choice button bg_63: -8554803830394914144
+      choice button bg_64: 5103080466190897674
+      choice button bg_65: 8042597166632374656
+      choice button bg_66: -3609539820254410461
+      choice button bg_67: 5680697033996833357
+      choice button bg_68: -8913400699098975182
+      choice button bg_69: 4678570658989858184
+      choice button bg_7: 1320635695188460216
+      choice button bg_70: -1121720919172558420
+      choice button bg_71: -2325332222711914607
+      choice button bg_72: -1149317379711015114
+      choice button bg_73: -855662422796103338
+      choice button bg_74: 7729995679172468542
+      choice button bg_75: -1372099891376629776
+      choice button bg_76: -91610500545539304
+      choice button bg_77: 5449397417307034522
+      choice button bg_78: 2774043152199472605
+      choice button bg_79: -5480369979237441006
+      choice button bg_8: -3683829756923231458
+      choice button bg_80: -3844852591014602413
+      choice button bg_81: 5807644285846498011
+      choice button bg_82: 7089305844247515207
+      choice button bg_83: -2916962440197089742
+      choice button bg_84: -1713868992551840536
+      choice button bg_85: -916682526335602580
+      choice button bg_86: -3401812968971044699
+      choice button bg_87: 7576302498446461539
+      choice button bg_88: 3659338318617807981
+      choice button bg_89: -6272417315548681076
+      choice button bg_9: -3180185609991824878
+      choice button bg_90: 3910762790771649483
+      choice button bg_91: -6360386796747697007
+      choice button bg_92: 4761486761946712614
+      choice button bg_93: -2782353704292441551
+      choice button bg_94: 9120774046426411645
+      choice button bg_95: 933421902591045215
+      choice button bg_96: -8273440161386147508
+      choice button bg_97: 2399294649011763067
+      choice button bg_98: 3583800474837670299
+      choice button bg_99: 5481369189429618144
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,652 @@
+fileFormatVersion: 2
+guid: 0c2e5b1d5ca7144dca5dc4db5369642d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1320473006705388889
+    second: dialogue panel_0
+  - first:
+      213: -2336538413773215773
+    second: dialogue panel_1
+  - first:
+      213: 5708483092042373428
+    second: dialogue panel_2
+  - first:
+      213: -2821372011425992333
+    second: dialogue panel_3
+  - first:
+      213: -140673599978806033
+    second: dialogue panel_4
+  - first:
+      213: -5130210681206992531
+    second: dialogue panel_5
+  - first:
+      213: -8334409949213799589
+    second: dialogue panel_6
+  - first:
+      213: 4870282059142366524
+    second: dialogue panel_7
+  - first:
+      213: 2783604375141359784
+    second: dialogue panel_8
+  - first:
+      213: 3521837035471632193
+    second: dialogue panel_9
+  - first:
+      213: -4820087665454251367
+    second: dialogue panel_10
+  - first:
+      213: -6515093290077546104
+    second: dialogue panel_11
+  - first:
+      213: -7510670919632148148
+    second: dialogue panel_12
+  - first:
+      213: -8303083620083142851
+    second: dialogue panel_13
+  - first:
+      213: -2550460530683741359
+    second: dialogue panel_14
+  - first:
+      213: 8104554221191404299
+    second: dialogue panel_15
+  - first:
+      213: -6125761928322040644
+    second: dialogue panel_16
+  - first:
+      213: -2597897063154172266
+    second: dialogue panel_17
+  - first:
+      213: 8504676945552600745
+    second: dialogue panel_18
+  - first:
+      213: 9122868444596543541
+    second: dialogue panel_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: dialogue panel_0
+      rect:
+        serializedVersion: 2
+        x: 2043
+        y: 683
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95daa241433435210800000000000000
+      internalID: 1320473006705388889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dialogue panel_1
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 49
+        width: 2114
+        height: 619
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e72ef231b2f29fd0800000000000000
+      internalID: -2336538413773215773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dialogue panel_2
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 634
+        width: 63
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 439528b902b983f40800000000000000
+      internalID: 5708483092042373428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dialogue panel_3
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 647
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37179b79a1978d8d0800000000000000
+      internalID: -2821372011425992333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dialogue panel_4
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 659
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe4ecfb2b1a3c0ef0800000000000000
+      internalID: -140673599978806033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dialogue panel_5
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 667
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d611eb30194ddc8b0800000000000000
+      internalID: -5130210681206992531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dialogue panel_6
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 661
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b41ac0f4a365c80800000000000000
+      internalID: -8334409949213799589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dialogue panel_7
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 658
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c35832b9ab7b69340800000000000000
+      internalID: 4870282059142366524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dialogue panel_8
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 642
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a026875e6951a620800000000000000
+      internalID: 2783604375141359784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dialogue panel_9
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 646
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 147f910df1410e030800000000000000
+      internalID: 3521837035471632193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dialogue panel_10
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 649
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9928b526ecb9b1db0800000000000000
+      internalID: -4820087665454251367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dialogue panel_11
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 652
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 889956ecb2db595a0800000000000000
+      internalID: -6515093290077546104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dialogue panel_12
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 653
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c492872879cb4c790800000000000000
+      internalID: -7510670919632148148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dialogue panel_13
+      rect:
+        serializedVersion: 2
+        x: 2011
+        y: 651
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3f649c607585cc80800000000000000
+      internalID: -8303083620083142851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dialogue panel_14
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 637
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15bf0f609a1fa9cd0800000000000000
+      internalID: -2550460530683741359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dialogue panel_15
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 618
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0b9109df19297070800000000000000
+      internalID: 8104554221191404299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dialogue panel_16
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 71
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbcb0cb5bfbecfaa0800000000000000
+      internalID: -6125761928322040644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dialogue panel_17
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 60
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e3aa3a26a62fbd0800000000000000
+      internalID: -2597897063154172266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dialogue panel_18
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 55
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aeed1d4f9ea60670800000000000000
+      internalID: 8504676945552600745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dialogue panel_19
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 56
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5302ccce380fa9e70800000000000000
+      internalID: 9122868444596543541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      dialogue panel_0: 1320473006705388889
+      dialogue panel_1: -2336538413773215773
+      dialogue panel_10: -4820087665454251367
+      dialogue panel_11: -6515093290077546104
+      dialogue panel_12: -7510670919632148148
+      dialogue panel_13: -8303083620083142851
+      dialogue panel_14: -2550460530683741359
+      dialogue panel_15: 8104554221191404299
+      dialogue panel_16: -6125761928322040644
+      dialogue panel_17: -2597897063154172266
+      dialogue panel_18: 8504676945552600745
+      dialogue panel_19: 9122868444596543541
+      dialogue panel_2: 5708483092042373428
+      dialogue panel_3: -2821372011425992333
+      dialogue panel_4: -140673599978806033
+      dialogue panel_5: -5130210681206992531
+      dialogue panel_6: -8334409949213799589
+      dialogue panel_7: 4870282059142366524
+      dialogue panel_8: 2783604375141359784
+      dialogue panel_9: 3521837035471632193
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
