@@ -61,7 +61,7 @@ public class BanquetEntry : MonoBehaviour
         // Con enters the banquet hall & notices Swan crying
         yield return ShowDialogueLine("Con", "Wow. This party is greater than anything I have ever seen.");
         yield return ShowDialogueLine("Con", "Yes... this is where I truly belong.");
-        yield return ShowDialogueLine("Swan", "(Crying)");
+        yield return ShowDialogueLine("Countess Swan", "(Crying)");
         yield return ShowDialogueLine("Con", "Oh. Is that animalistocrat crying?");
         yield return ShowDialogueLine("Con", "Maybe I should help her.");
         yield return ShowDialogueLine("Con", "...");
@@ -133,6 +133,8 @@ public class BanquetEntry : MonoBehaviour
             if (ai != null) ai.ActivateRivalAI();
             else Debug.LogError("[BanquetEntry] RivalAI component missing on rivalChicken!");
         }
+
+        // ACTIVATE STATUS BARS
 
         GameTaskTracker.StartTask("task1", "Help Countess Swan");
         SetObjectiveText("Help Countess Swan");
