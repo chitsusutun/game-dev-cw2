@@ -1,0 +1,1120 @@
+fileFormatVersion: 2
+guid: 3d7aef0fad29c4d6ca9a689624f9a531
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4637991193065512781
+    second: rival status bar_0
+  - first:
+      213: -5007120134024136674
+    second: rival status bar_1
+  - first:
+      213: -2415260935035663053
+    second: rival status bar_2
+  - first:
+      213: 3006920501804236481
+    second: rival status bar_3
+  - first:
+      213: -573001835607688688
+    second: rival status bar_4
+  - first:
+      213: 448760350101782928
+    second: rival status bar_5
+  - first:
+      213: -7502100426005072728
+    second: rival status bar_6
+  - first:
+      213: -7145933653756473932
+    second: rival status bar_7
+  - first:
+      213: -320518912210880624
+    second: rival status bar_8
+  - first:
+      213: -4797640080333903900
+    second: rival status bar_9
+  - first:
+      213: 468703349298726314
+    second: rival status bar_10
+  - first:
+      213: 531183158780627153
+    second: rival status bar_11
+  - first:
+      213: 4123979633649701207
+    second: rival status bar_12
+  - first:
+      213: 1107870436885285681
+    second: rival status bar_13
+  - first:
+      213: 165528141152573954
+    second: rival status bar_14
+  - first:
+      213: 5740472572331230658
+    second: rival status bar_15
+  - first:
+      213: 2220011364532407240
+    second: rival status bar_16
+  - first:
+      213: -8943459388439942263
+    second: rival status bar_17
+  - first:
+      213: 5394171967061231726
+    second: rival status bar_18
+  - first:
+      213: -7333553254347942729
+    second: rival status bar_19
+  - first:
+      213: 1127969339127304405
+    second: rival status bar_20
+  - first:
+      213: 8352490816418002246
+    second: rival status bar_21
+  - first:
+      213: 5734838388227372243
+    second: rival status bar_22
+  - first:
+      213: -63863572800514490
+    second: rival status bar_23
+  - first:
+      213: -1992758687890171969
+    second: rival status bar_24
+  - first:
+      213: 2608603734687913539
+    second: rival status bar_25
+  - first:
+      213: 1705130863752556507
+    second: rival status bar_26
+  - first:
+      213: -8272289661844159833
+    second: rival status bar_27
+  - first:
+      213: 5326287579370745681
+    second: rival status bar_28
+  - first:
+      213: 6914790706555783172
+    second: rival status bar_29
+  - first:
+      213: 576535963933184241
+    second: rival status bar_30
+  - first:
+      213: -5880879633422545490
+    second: rival status bar_31
+  - first:
+      213: -5748163641900191700
+    second: rival status bar_32
+  - first:
+      213: -2035650192743157846
+    second: rival status bar_33
+  - first:
+      213: 362914752678294696
+    second: rival status bar_34
+  - first:
+      213: -8429939832010005682
+    second: rival status bar_35
+  - first:
+      213: -1909683916534115933
+    second: rival status bar_36
+  - first:
+      213: -3609204785809456005
+    second: rival status bar_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rival status bar_0
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 18
+        width: 2120
+        height: 681
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4f5f0eba647d5040800000000000000
+      internalID: 4637991193065512781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_1
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 659
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e18f8c754c2238ab0800000000000000
+      internalID: -5007120134024136674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_2
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 630
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33d4257e9f44b7ed0800000000000000
+      internalID: -2415260935035663053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_3
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 635
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ce71e9d34abab920800000000000000
+      internalID: 3006920501804236481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_4
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 627
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01af4fccdd94c08f0800000000000000
+      internalID: -573001835607688688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_5
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 642
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 091c81929215a3600800000000000000
+      internalID: 448760350101782928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_6
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 644
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a439ae096f23e790800000000000000
+      internalID: -7502100426005072728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_7
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 628
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd0653e33b84dc90800000000000000
+      internalID: -7145933653756473932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_8
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 616
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09730ed5fb94d8bf0800000000000000
+      internalID: -320518912210880624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_9
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 622
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e7658314cb5b6db0800000000000000
+      internalID: -4797640080333903900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_10
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 623
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa58cff763b218600800000000000000
+      internalID: 468703349298726314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_11
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 618
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d80ac1c4442f5700800000000000000
+      internalID: 531183158780627153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_12
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 612
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 751d2a480a15b3930800000000000000
+      internalID: 4123979633649701207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_13
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 626
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13b44b7ea42ff5f00800000000000000
+      internalID: 1107870436885285681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_14
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 629
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20adab5a7f21c4200800000000000000
+      internalID: 165528141152573954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_15
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 598
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c50da4e3614aaf40800000000000000
+      internalID: 5740472572331230658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_16
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 612
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cbc84ce2901fce10800000000000000
+      internalID: 2220011364532407240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_17
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 618
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98ba7e8121372e380800000000000000
+      internalID: -8943459388439942263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_18
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 611
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e680e0213d2fbda40800000000000000
+      internalID: 5394171967061231726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_19
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 586
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b45e258b2cf93a90800000000000000
+      internalID: -7333553254347942729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_20
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 592
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d01730432a57af00800000000000000
+      internalID: 1127969339127304405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_21
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 592
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 645be46e4220ae370800000000000000
+      internalID: 8352490816418002246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_22
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 120
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d4f09e212d369f40800000000000000
+      internalID: 5734838388227372243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_23
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 121
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 646532d3b6c1d1ff0800000000000000
+      internalID: -63863572800514490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_24
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 120
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb79b3d088c4854e0800000000000000
+      internalID: -1992758687890171969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_25
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 110
+        width: 32
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34694d5964f933420800000000000000
+      internalID: 2608603734687913539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_26
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 126
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdfa6858c77d9a710800000000000000
+      internalID: 1705130863752556507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_27
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 120
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a284aa816ce23d80800000000000000
+      internalID: -8272289661844159833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_28
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 97
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15fe7f36556cae940800000000000000
+      internalID: 5326287579370745681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_29
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 104
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4080e60f28546ff50800000000000000
+      internalID: 6914790706555783172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_30
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 103
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f099729764400800800000000000000
+      internalID: 576535963933184241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_31
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 85
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead0503b12be26ea0800000000000000
+      internalID: -5880879633422545490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_32
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 87
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2039bd6f9b6a30b0800000000000000
+      internalID: -5748163641900191700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_33
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 95
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aafa69e5feaefb3e0800000000000000
+      internalID: -2035650192743157846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_34
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 81
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a473257b05590500800000000000000
+      internalID: 362914752678294696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_35
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 47
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e43a023f266d20b80800000000000000
+      internalID: -8429939832010005682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_36
+      rect:
+        serializedVersion: 2
+        x: 2013
+        y: 49
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a115b988907f75e0800000000000000
+      internalID: -1909683916534115933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rival status bar_37
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 31
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b740034ae5789edc0800000000000000
+      internalID: -3609204785809456005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rival status bar_0: 4637991193065512781
+      rival status bar_1: -5007120134024136674
+      rival status bar_10: 468703349298726314
+      rival status bar_11: 531183158780627153
+      rival status bar_12: 4123979633649701207
+      rival status bar_13: 1107870436885285681
+      rival status bar_14: 165528141152573954
+      rival status bar_15: 5740472572331230658
+      rival status bar_16: 2220011364532407240
+      rival status bar_17: -8943459388439942263
+      rival status bar_18: 5394171967061231726
+      rival status bar_19: -7333553254347942729
+      rival status bar_2: -2415260935035663053
+      rival status bar_20: 1127969339127304405
+      rival status bar_21: 8352490816418002246
+      rival status bar_22: 5734838388227372243
+      rival status bar_23: -63863572800514490
+      rival status bar_24: -1992758687890171969
+      rival status bar_25: 2608603734687913539
+      rival status bar_26: 1705130863752556507
+      rival status bar_27: -8272289661844159833
+      rival status bar_28: 5326287579370745681
+      rival status bar_29: 6914790706555783172
+      rival status bar_3: 3006920501804236481
+      rival status bar_30: 576535963933184241
+      rival status bar_31: -5880879633422545490
+      rival status bar_32: -5748163641900191700
+      rival status bar_33: -2035650192743157846
+      rival status bar_34: 362914752678294696
+      rival status bar_35: -8429939832010005682
+      rival status bar_36: -1909683916534115933
+      rival status bar_37: -3609204785809456005
+      rival status bar_4: -573001835607688688
+      rival status bar_5: 448760350101782928
+      rival status bar_6: -7502100426005072728
+      rival status bar_7: -7145933653756473932
+      rival status bar_8: -320518912210880624
+      rival status bar_9: -4797640080333903900
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

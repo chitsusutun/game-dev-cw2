@@ -1,0 +1,4032 @@
+fileFormatVersion: 2
+guid: 365505919f4b348a69e9462534411442
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4181172184547855390
+    second: con status bar_0
+  - first:
+      213: 6165087838850836062
+    second: con status bar_1
+  - first:
+      213: -7709422239061828418
+    second: con status bar_2
+  - first:
+      213: -3598299422062444251
+    second: con status bar_3
+  - first:
+      213: -2599796737436194989
+    second: con status bar_4
+  - first:
+      213: 7507145279438396142
+    second: con status bar_5
+  - first:
+      213: 3464611838997694483
+    second: con status bar_6
+  - first:
+      213: -7781142773255474040
+    second: con status bar_7
+  - first:
+      213: -185658819799552816
+    second: con status bar_8
+  - first:
+      213: 2214088860293492510
+    second: con status bar_9
+  - first:
+      213: 2194549834620202209
+    second: con status bar_10
+  - first:
+      213: 9105247611986331878
+    second: con status bar_11
+  - first:
+      213: -4859084764490814291
+    second: con status bar_12
+  - first:
+      213: -6309322585315554807
+    second: con status bar_13
+  - first:
+      213: -8476685319587844141
+    second: con status bar_14
+  - first:
+      213: 7542996956736182116
+    second: con status bar_15
+  - first:
+      213: 377997607608498082
+    second: con status bar_16
+  - first:
+      213: 8248649996870132003
+    second: con status bar_17
+  - first:
+      213: 914894886184314544
+    second: con status bar_18
+  - first:
+      213: -2007395486700188956
+    second: con status bar_19
+  - first:
+      213: -2696704791667449637
+    second: con status bar_20
+  - first:
+      213: 8111956511564980523
+    second: con status bar_21
+  - first:
+      213: 3302623451493878734
+    second: con status bar_22
+  - first:
+      213: 3386129238183193922
+    second: con status bar_23
+  - first:
+      213: -90068465628711554
+    second: con status bar_24
+  - first:
+      213: -4648855042458702108
+    second: con status bar_25
+  - first:
+      213: 7589117335019386013
+    second: con status bar_26
+  - first:
+      213: -8270812329818564171
+    second: con status bar_27
+  - first:
+      213: -191742583267776773
+    second: con status bar_28
+  - first:
+      213: 7656900927702563841
+    second: con status bar_29
+  - first:
+      213: -7015614568805631420
+    second: con status bar_30
+  - first:
+      213: -4522966007504167268
+    second: con status bar_31
+  - first:
+      213: 1865392452109722363
+    second: con status bar_32
+  - first:
+      213: 4610229095043127156
+    second: con status bar_33
+  - first:
+      213: -1722550797926426516
+    second: con status bar_34
+  - first:
+      213: -8664927675138770193
+    second: con status bar_35
+  - first:
+      213: 6384691507013072185
+    second: con status bar_36
+  - first:
+      213: -654158591587472522
+    second: con status bar_37
+  - first:
+      213: 5017727762728275463
+    second: con status bar_38
+  - first:
+      213: 1426951663709230461
+    second: con status bar_39
+  - first:
+      213: -4585909684520320566
+    second: con status bar_40
+  - first:
+      213: 1723767819645885121
+    second: con status bar_41
+  - first:
+      213: -5638768143133890240
+    second: con status bar_42
+  - first:
+      213: 8329649090351112429
+    second: con status bar_43
+  - first:
+      213: 6359584578621082137
+    second: con status bar_44
+  - first:
+      213: -1608006264234988492
+    second: con status bar_45
+  - first:
+      213: 4193840565275107923
+    second: con status bar_46
+  - first:
+      213: 705913800877395398
+    second: con status bar_47
+  - first:
+      213: -2124932732032459803
+    second: con status bar_48
+  - first:
+      213: 883782124910825314
+    second: con status bar_49
+  - first:
+      213: 7194548073315808732
+    second: con status bar_50
+  - first:
+      213: -4540880152830994451
+    second: con status bar_51
+  - first:
+      213: -6423239026767469247
+    second: con status bar_52
+  - first:
+      213: 473329892863360728
+    second: con status bar_53
+  - first:
+      213: -3264777524085039136
+    second: con status bar_54
+  - first:
+      213: -2546009031625828726
+    second: con status bar_55
+  - first:
+      213: -3548764052967575013
+    second: con status bar_56
+  - first:
+      213: 3697342503375604921
+    second: con status bar_57
+  - first:
+      213: 3684706267859145574
+    second: con status bar_58
+  - first:
+      213: 7748248726676972994
+    second: con status bar_59
+  - first:
+      213: 1218214262658905304
+    second: con status bar_60
+  - first:
+      213: 4163476029469403905
+    second: con status bar_61
+  - first:
+      213: 2868417341440203624
+    second: con status bar_62
+  - first:
+      213: -9097528014285946530
+    second: con status bar_63
+  - first:
+      213: 7746193944758852365
+    second: con status bar_64
+  - first:
+      213: -8412488369400869024
+    second: con status bar_65
+  - first:
+      213: -1159966128569448899
+    second: con status bar_66
+  - first:
+      213: -1992934703831624231
+    second: con status bar_67
+  - first:
+      213: -7182809837553825430
+    second: con status bar_68
+  - first:
+      213: 4646812969894665831
+    second: con status bar_69
+  - first:
+      213: -4795003728857810960
+    second: con status bar_70
+  - first:
+      213: -7587337712654203898
+    second: con status bar_71
+  - first:
+      213: 3529438940844137995
+    second: con status bar_72
+  - first:
+      213: 1763781477706607098
+    second: con status bar_73
+  - first:
+      213: 7803257789449552029
+    second: con status bar_74
+  - first:
+      213: -4959921342742931636
+    second: con status bar_75
+  - first:
+      213: 1673850189549932811
+    second: con status bar_76
+  - first:
+      213: 4367702523369981880
+    second: con status bar_77
+  - first:
+      213: -6569054308024861978
+    second: con status bar_78
+  - first:
+      213: 1933774808863172759
+    second: con status bar_79
+  - first:
+      213: 7067836855287581930
+    second: con status bar_80
+  - first:
+      213: 8674299636314243779
+    second: con status bar_81
+  - first:
+      213: -764709289860416817
+    second: con status bar_82
+  - first:
+      213: -4992455821610657652
+    second: con status bar_83
+  - first:
+      213: 1152017907021164555
+    second: con status bar_84
+  - first:
+      213: 4708369399631079078
+    second: con status bar_85
+  - first:
+      213: 7405233503942724161
+    second: con status bar_86
+  - first:
+      213: 15691297246425023
+    second: con status bar_87
+  - first:
+      213: -7256356503200085814
+    second: con status bar_88
+  - first:
+      213: 1991198054408834908
+    second: con status bar_89
+  - first:
+      213: 7477041207580749091
+    second: con status bar_90
+  - first:
+      213: -341608870982550424
+    second: con status bar_91
+  - first:
+      213: 5216152468643805402
+    second: con status bar_92
+  - first:
+      213: -5632160537599275436
+    second: con status bar_93
+  - first:
+      213: 1162815507439626390
+    second: con status bar_94
+  - first:
+      213: 1335229465992248541
+    second: con status bar_95
+  - first:
+      213: 6440898671827645615
+    second: con status bar_96
+  - first:
+      213: 4383441520749600203
+    second: con status bar_97
+  - first:
+      213: -8528979608174935199
+    second: con status bar_98
+  - first:
+      213: 3157746703086728647
+    second: con status bar_99
+  - first:
+      213: -2654384075847679081
+    second: con status bar_100
+  - first:
+      213: -9105942641127756902
+    second: con status bar_101
+  - first:
+      213: 7991027229301354085
+    second: con status bar_102
+  - first:
+      213: -3592841116025287118
+    second: con status bar_103
+  - first:
+      213: -4164318280255826653
+    second: con status bar_104
+  - first:
+      213: 2867812072247782010
+    second: con status bar_105
+  - first:
+      213: 8595682460633625063
+    second: con status bar_106
+  - first:
+      213: 5542987902747141793
+    second: con status bar_107
+  - first:
+      213: 1804680551462655516
+    second: con status bar_108
+  - first:
+      213: -6041587275352653849
+    second: con status bar_109
+  - first:
+      213: -6923197008039954378
+    second: con status bar_110
+  - first:
+      213: -3706005658140519660
+    second: con status bar_111
+  - first:
+      213: -3981483377452683393
+    second: con status bar_112
+  - first:
+      213: -6984532351932411250
+    second: con status bar_113
+  - first:
+      213: -4029325432529689078
+    second: con status bar_114
+  - first:
+      213: -9074767569976223168
+    second: con status bar_115
+  - first:
+      213: 4709080092226585186
+    second: con status bar_116
+  - first:
+      213: 5345259119090935324
+    second: con status bar_117
+  - first:
+      213: 873139370072416324
+    second: con status bar_118
+  - first:
+      213: -5716570160420624864
+    second: con status bar_119
+  - first:
+      213: 8718392545606524541
+    second: con status bar_120
+  - first:
+      213: 7985527872290922235
+    second: con status bar_121
+  - first:
+      213: -8580387197557180902
+    second: con status bar_122
+  - first:
+      213: 1099552472727131123
+    second: con status bar_123
+  - first:
+      213: -7201855105470812437
+    second: con status bar_124
+  - first:
+      213: 3094680167286023676
+    second: con status bar_125
+  - first:
+      213: 6023550315243235470
+    second: con status bar_126
+  - first:
+      213: -2724925941828265148
+    second: con status bar_127
+  - first:
+      213: 3269007124603041604
+    second: con status bar_128
+  - first:
+      213: -3893305271481271460
+    second: con status bar_129
+  - first:
+      213: -632221260897065867
+    second: con status bar_130
+  - first:
+      213: -2313834558578133788
+    second: con status bar_131
+  - first:
+      213: -8366782898702835826
+    second: con status bar_132
+  - first:
+      213: 9097775255345793613
+    second: con status bar_133
+  - first:
+      213: -8644924660467030069
+    second: con status bar_134
+  - first:
+      213: -7114792885133359971
+    second: con status bar_135
+  - first:
+      213: 3956077838903050534
+    second: con status bar_136
+  - first:
+      213: 3974782493659775192
+    second: con status bar_137
+  - first:
+      213: -7131885386290535289
+    second: con status bar_138
+  - first:
+      213: 2418651538349800286
+    second: con status bar_139
+  - first:
+      213: -722028750921163252
+    second: con status bar_140
+  - first:
+      213: -7490153851878856806
+    second: con status bar_141
+  - first:
+      213: -5109724831287478681
+    second: con status bar_142
+  - first:
+      213: 8491821840047641160
+    second: con status bar_143
+  - first:
+      213: -9032008490516241541
+    second: con status bar_144
+  - first:
+      213: 5883546418137841367
+    second: con status bar_145
+  - first:
+      213: -730231121427554088
+    second: con status bar_146
+  - first:
+      213: -6270885323610096776
+    second: con status bar_147
+  - first:
+      213: 6175529467566302878
+    second: con status bar_148
+  - first:
+      213: 7439277242825872065
+    second: con status bar_149
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: con status bar_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 630
+        width: 170
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e3f74b0d0e79f5c0800000000000000
+      internalID: -4181172184547855390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_1
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 693
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e56e8c3b9bace8550800000000000000
+      internalID: 6165087838850836062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_2
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 696
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc1931e151a20590800000000000000
+      internalID: -7709422239061828418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_3
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 689
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52189708db5401ec0800000000000000
+      internalID: -3598299422062444251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_4
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 699
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35765e044aaabebd0800000000000000
+      internalID: -2599796737436194989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_5
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 680
+        width: 42
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eea1d2a6bdcbe2860800000000000000
+      internalID: 7507145279438396142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_6
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 670
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 318021c7c16c41030800000000000000
+      internalID: 3464611838997694483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_7
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 657
+        width: 67
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 884728dbfd3d30490800000000000000
+      internalID: -7781142773255474040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_8
+      rect:
+        serializedVersion: 2
+        x: 1527
+        y: 695
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dced6c79486c6df0800000000000000
+      internalID: -185658819799552816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_9
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 627
+        width: 67
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1f61f276160abe10800000000000000
+      internalID: 2214088860293492510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_10
+      rect:
+        serializedVersion: 2
+        x: 1876
+        y: 630
+        width: 54
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eced66827b947e10800000000000000
+      internalID: 2194549834620202209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_11
+      rect:
+        serializedVersion: 2
+        x: 1999
+        y: 638
+        width: 57
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e84b6026765c5e70800000000000000
+      internalID: 9105247611986331878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_12
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 580
+        width: 104
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac2307b620119cb0800000000000000
+      internalID: -4859084764490814291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_13
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 677
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90acae07988c078a0800000000000000
+      internalID: -6309322585315554807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_14
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 677
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dfa23dfc93cc5a80800000000000000
+      internalID: -8476685319587844141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_15
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 651
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 467dc1484cb1ea860800000000000000
+      internalID: 7542996956736182116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_16
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 604
+        width: 168
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a7b37742daee3500800000000000000
+      internalID: 377997607608498082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_17
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 675
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 321a8fb0877197270800000000000000
+      internalID: 8248649996870132003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_18
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 598
+        width: 49
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b666d93d0c52bc00800000000000000
+      internalID: 914894886184314544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_19
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 669
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea4383c07c4424e0800000000000000
+      internalID: -2007395486700188956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_20
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 667
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd0619c9741639ad0800000000000000
+      internalID: -2696704791667449637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_21
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 659
+        width: 22
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b216f31e775739070800000000000000
+      internalID: 8111956511564980523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_22
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 665
+        width: 46
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecbca25f78645dd20800000000000000
+      internalID: 3302623451493878734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_23
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 656
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d29750a92fdfe20800000000000000
+      internalID: 3386129238183193922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_24
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 677
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e757cbc253300cef0800000000000000
+      internalID: -90068465628711554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_25
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 677
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ee27f538f2fb7fb0800000000000000
+      internalID: -4648855042458702108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_26
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 578
+        width: 156
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d94f690e106f15960800000000000000
+      internalID: 7589117335019386013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_27
+      rect:
+        serializedVersion: 2
+        x: 1961
+        y: 602
+        width: 45
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b95e35b10c283d80800000000000000
+      internalID: -8270812329818564171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_28
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 651
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf6220ce22bc65df0800000000000000
+      internalID: -191742583267776773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_29
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 602
+        width: 67
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10cf11463d6c24a60800000000000000
+      internalID: 7656900927702563841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_30
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 649
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44af84158b783ae90800000000000000
+      internalID: -7015614568805631420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_31
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 625
+        width: 81
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9e1c8f31623b31c0800000000000000
+      internalID: -4522966007504167268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_32
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 619
+        width: 62
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf2e1ba4d8433e910800000000000000
+      internalID: 1865392452109722363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_33
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 568
+        width: 66
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47757379fe2daff30800000000000000
+      internalID: 4610229095043127156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_34
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 584
+        width: 54
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c68970efc254818e0800000000000000
+      internalID: -1722550797926426516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_35
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 613
+        width: 47
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feaf6ee203effb780800000000000000
+      internalID: -8664927675138770193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_36
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 646
+        width: 28
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 935b7fb191bfa9850800000000000000
+      internalID: 6384691507013072185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_37
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 640
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67ba8a11a36fbe6f0800000000000000
+      internalID: -654158591587472522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_38
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 642
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70ec80da0dc82a540800000000000000
+      internalID: 5017727762728275463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_39
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 619
+        width: 31
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d759a035afc8dc310800000000000000
+      internalID: 1426951663709230461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_40
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 641
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac1842a60739b50c0800000000000000
+      internalID: -4585909684520320566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_41
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 616
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca1e35f2bd0ce710800000000000000
+      internalID: 1723767819645885121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_42
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 600
+        width: 98
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04927b1df321fb1b0800000000000000
+      internalID: -5638768143133890240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_43
+      rect:
+        serializedVersion: 2
+        x: 1407
+        y: 655
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de0a80e17bbd89370800000000000000
+      internalID: 8329649090351112429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_44
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 659
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a03cfca78c14850800000000000000
+      internalID: 6359584578621082137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_45
+      rect:
+        serializedVersion: 2
+        x: 1604
+        y: 630
+        width: 40
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43cabaf72d63fa9e0800000000000000
+      internalID: -1608006264234988492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_46
+      rect:
+        serializedVersion: 2
+        x: 1828
+        y: 645
+        width: 39
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 352a8d136c3833a30800000000000000
+      internalID: 4193840565275107923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_47
+      rect:
+        serializedVersion: 2
+        x: 1929
+        y: 632
+        width: 43
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cdc75f9cd8ebc900800000000000000
+      internalID: 705913800877395398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_48
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 632
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ebda9740f8b282e0800000000000000
+      internalID: -2124932732032459803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_49
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 632
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f462ef823d34c00800000000000000
+      internalID: 883782124910825314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_50
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 606
+        width: 29
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd5b575ba5b28d360800000000000000
+      internalID: 7194548073315808732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_51
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 618
+        width: 13
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de713e24f8d8bf0c0800000000000000
+      internalID: -4540880152830994451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_52
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 644
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 145691e03221cd6a0800000000000000
+      internalID: -6423239026767469247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_53
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 600
+        width: 60
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8deb1bd970b919600800000000000000
+      internalID: 473329892863360728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_54
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 641
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef5b3ea32e21b2d0800000000000000
+      internalID: -3264777524085039136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_55
+      rect:
+        serializedVersion: 2
+        x: 2017
+        y: 628
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a86910b6642caacd0800000000000000
+      internalID: -2546009031625828726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_56
+      rect:
+        serializedVersion: 2
+        x: 2025
+        y: 604
+        width: 12
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b12313f55e140cec0800000000000000
+      internalID: -3548764052967575013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_57
+      rect:
+        serializedVersion: 2
+        x: 2116
+        y: 615
+        width: 56
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc08aeda699f4330800000000000000
+      internalID: 3697342503375604921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_58
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 618
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 663566504d4b22330800000000000000
+      internalID: 3684706267859145574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_59
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 610
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c524f83a2f478b60800000000000000
+      internalID: 7748248726676972994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_60
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 610
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d43912ea67f7e010800000000000000
+      internalID: 1218214262658905304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_61
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 627
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10ba067c363a7c930800000000000000
+      internalID: 4163476029469403905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_62
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 614
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b1d10ef5aaec720800000000000000
+      internalID: 2868417341440203624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_63
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 615
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e514256c8761fb180800000000000000
+      internalID: -9097528014285946530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_64
+      rect:
+        serializedVersion: 2
+        x: 1637
+        y: 617
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b12a60a52008b60800000000000000
+      internalID: 7746193944758852365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_65
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 611
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f81c83666d04b80800000000000000
+      internalID: -8412488369400869024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_66
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 625
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d36022ba3f8f6efe0800000000000000
+      internalID: -1159966128569448899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_67
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 610
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d55195227ca754e0800000000000000
+      internalID: -1992934703831624231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_68
+      rect:
+        serializedVersion: 2
+        x: 1802
+        y: 620
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a694c674288815c90800000000000000
+      internalID: -7182809837553825430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_69
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 626
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76edf38b6cbcc7040800000000000000
+      internalID: 4646812969894665831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_70
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 610
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f7b1cc7389b47db0800000000000000
+      internalID: -4795003728857810960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_71
+      rect:
+        serializedVersion: 2
+        x: 1909
+        y: 630
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 604425ebc8c54b690800000000000000
+      internalID: -7587337712654203898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_72
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 610
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0e127554061bf030800000000000000
+      internalID: 3529438940844137995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_73
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 606
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af9ad18b8e53a7810800000000000000
+      internalID: 1763781477706607098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_74
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 601
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d90c0f6bd9dba4c60800000000000000
+      internalID: 7803257789449552029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_75
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 610
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c47ddeb41d1da2bb0800000000000000
+      internalID: -4959921342742931636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_76
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 618
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b01185301e5ba3710800000000000000
+      internalID: 1673850189549932811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_77
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 610
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b78b0ecd423d9c30800000000000000
+      internalID: 4367702523369981880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_78
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 584
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eabde349e706d4a0800000000000000
+      internalID: -6569054308024861978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_79
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 570
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79863ed61f526da10800000000000000
+      internalID: 1933774808863172759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_80
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 602
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec84d14c20061260800000000000000
+      internalID: 7067836855287581930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_81
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 584
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c28fc19f8d416870800000000000000
+      internalID: 8674299636314243779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_82
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 562
+        width: 38
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcabd65d3f43365f0800000000000000
+      internalID: -764709289860416817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_83
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 578
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c88d014a1eb37bab0800000000000000
+      internalID: -4992455821610657652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_84
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 0
+        width: 2117
+        height: 563
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b00b2eace2accff00800000000000000
+      internalID: 1152017907021164555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_85
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 46
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a66450e50d775140800000000000000
+      internalID: 4708369399631079078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_86
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 16
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ac35123aca4c660800000000000000
+      internalID: 7405233503942724161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_87
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 63
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbf2076d62fb73000800000000000000
+      internalID: 15691297246425023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_88
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 27
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac8c927c43e3c4b90800000000000000
+      internalID: -7256356503200085814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_89
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 97
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5fcc76a41822ab10800000000000000
+      internalID: 1991198054408834908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_90
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 79
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32deeccfc59c3c760800000000000000
+      internalID: 7477041207580749091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_91
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 63
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c76f0ba8c524bf0800000000000000
+      internalID: -341608870982550424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_92
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 81
+        width: 50
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad87acba80f736840800000000000000
+      internalID: 5216152468643805402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_93
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 27
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e0c6ed4db86d1b0800000000000000
+      internalID: -5632160537599275436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_94
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 15
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 698214c0b86232010800000000000000
+      internalID: 1162815507439626390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_95
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 130
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddc3a1eff10b78210800000000000000
+      internalID: 1335229465992248541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_96
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 102
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa47298773ba26950800000000000000
+      internalID: 6440898671827645615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_97
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 17
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcd5af1b6dc15dc30800000000000000
+      internalID: 4383441520749600203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_98
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 86
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 163ce2e1c3af2a980800000000000000
+      internalID: -8528979608174935199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_99
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 17
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c5352065e192db20800000000000000
+      internalID: 3157746703086728647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_100
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 85
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79345ad1fbbb92bd0800000000000000
+      internalID: -2654384075847679081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_101
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 77
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b6f7ac96131a180800000000000000
+      internalID: -9105942641127756902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_102
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 27
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56e2bf04de4d5ee60800000000000000
+      internalID: 7991027229301354085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_103
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 79
+        width: 33
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e05e86a0aa32ec0800000000000000
+      internalID: -3592841116025287118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_104
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 85
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3259fad669e5536c0800000000000000
+      internalID: -4164318280255826653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_105
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 93
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ae7e8a2e38cc720800000000000000
+      internalID: 2867812072247782010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_106
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 101
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e17f14f7aff94770800000000000000
+      internalID: 8595682460633625063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_107
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 85
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a6e7892126acec40800000000000000
+      internalID: 5542987902747141793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_108
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 132
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c16dcf266638b0910800000000000000
+      internalID: 1804680551462655516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_109
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 119
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7efb51df168f72ca0800000000000000
+      internalID: -6041587275352653849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_110
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 87
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6383bb9700ddbef90800000000000000
+      internalID: -6923197008039954378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_111
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 130
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41352fa3d7f919cc0800000000000000
+      internalID: -3706005658140519660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_112
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 81
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f6fc786fdeeb8c0800000000000000
+      internalID: -3981483377452683393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_113
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 85
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8258d0e4d4f11f90800000000000000
+      internalID: -6984532351932411250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_114
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 90
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a06ee9d0ed5f418c0800000000000000
+      internalID: -4029325432529689078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_115
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 98
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a155ca9f2ff0280800000000000000
+      internalID: -9074767569976223168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_116
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 86
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2628704e4630a5140800000000000000
+      internalID: 4709080092226585186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_117
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 114
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1625d139dc2e2a40800000000000000
+      internalID: 5345259119090935324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_118
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 17
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 440239881a30e1c00800000000000000
+      internalID: 873139370072416324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_119
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 85
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 026e78e0ab9aaa0b0800000000000000
+      internalID: -5716570160420624864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_120
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 81
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7e5a4504d3fdf870800000000000000
+      internalID: 8718392545606524541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_121
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 87
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe91eb6a4b42de60800000000000000
+      internalID: 7985527872290922235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_122
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 89
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a167b4efd475ce880800000000000000
+      internalID: -8580387197557180902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_123
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 85
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f39dc4f525624f00800000000000000
+      internalID: 1099552472727131123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_124
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 85
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee249a40fedd0c90800000000000000
+      internalID: -7201855105470812437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_125
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 96
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf5a780473382fa20800000000000000
+      internalID: 3094680167286023676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_126
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 15
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e88e3caf813f79350800000000000000
+      internalID: 6023550315243235470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_127
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 87
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44b541e0b4e1f2ad0800000000000000
+      internalID: -2724925941828265148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_128
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 85
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4477f2ee8a8dd5d20800000000000000
+      internalID: 3269007124603041604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_129
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 143
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5bf333bb7338f9c0800000000000000
+      internalID: -3893305271481271460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_130
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 162
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 574e7c4ec16e937f0800000000000000
+      internalID: -632221260897065867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_131
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 82
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e47dea6abb93efd0800000000000000
+      internalID: -2313834558578133788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_132
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 79
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f1102684733eb80800000000000000
+      internalID: -8366782898702835826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_133
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 41
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a8935846ac14e70800000000000000
+      internalID: 9097775255345793613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_134
+      rect:
+        serializedVersion: 2
+        x: 1447
+        y: 87
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc729d6f2de070880800000000000000
+      internalID: -8644924660467030069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_135
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 63
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d944627119d234d90800000000000000
+      internalID: -7114792885133359971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_136
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 128
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6218c9395dfc6e630800000000000000
+      internalID: 3956077838903050534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_137
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 85
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d048026e93492730800000000000000
+      internalID: 3974782493659775192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_138
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 47
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7846a5b0704760d90800000000000000
+      internalID: -7131885386290535289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_139
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 84
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5bbac272c6c09120800000000000000
+      internalID: 2418651538349800286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_140
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 128
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0e99bf2da6daf5f0800000000000000
+      internalID: -722028750921163252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_141
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 74
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a97acb991c0ad0890800000000000000
+      internalID: -7490153851878856806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_142
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 89
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 766fd13a65c9619b0800000000000000
+      internalID: -5109724831287478681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_143
+      rect:
+        serializedVersion: 2
+        x: 1854
+        y: 65
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84291ffc8f209d570800000000000000
+      internalID: 8491821840047641160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_144
+      rect:
+        serializedVersion: 2
+        x: 1856
+        y: 92
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b73a77aa12cd7a280800000000000000
+      internalID: -9032008490516241541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_145
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 113
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7deb0a08b4e86a150800000000000000
+      internalID: 5883546418137841367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_146
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 77
+        width: 16
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d0206bf9a2bdd5f0800000000000000
+      internalID: -730231121427554088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_147
+      rect:
+        serializedVersion: 2
+        x: 1896
+        y: 49
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b7203d50759f8a0800000000000000
+      internalID: -6270885323610096776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_148
+      rect:
+        serializedVersion: 2
+        x: 1938
+        y: 80
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e962f36d453e3b550800000000000000
+      internalID: 6175529467566302878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: con status bar_149
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 81
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c29844cc3f9d3760800000000000000
+      internalID: 7439277242825872065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      con status bar_0: -4181172184547855390
+      con status bar_1: 6165087838850836062
+      con status bar_10: 2194549834620202209
+      con status bar_100: -2654384075847679081
+      con status bar_101: -9105942641127756902
+      con status bar_102: 7991027229301354085
+      con status bar_103: -3592841116025287118
+      con status bar_104: -4164318280255826653
+      con status bar_105: 2867812072247782010
+      con status bar_106: 8595682460633625063
+      con status bar_107: 5542987902747141793
+      con status bar_108: 1804680551462655516
+      con status bar_109: -6041587275352653849
+      con status bar_11: 9105247611986331878
+      con status bar_110: -6923197008039954378
+      con status bar_111: -3706005658140519660
+      con status bar_112: -3981483377452683393
+      con status bar_113: -6984532351932411250
+      con status bar_114: -4029325432529689078
+      con status bar_115: -9074767569976223168
+      con status bar_116: 4709080092226585186
+      con status bar_117: 5345259119090935324
+      con status bar_118: 873139370072416324
+      con status bar_119: -5716570160420624864
+      con status bar_12: -4859084764490814291
+      con status bar_120: 8718392545606524541
+      con status bar_121: 7985527872290922235
+      con status bar_122: -8580387197557180902
+      con status bar_123: 1099552472727131123
+      con status bar_124: -7201855105470812437
+      con status bar_125: 3094680167286023676
+      con status bar_126: 6023550315243235470
+      con status bar_127: -2724925941828265148
+      con status bar_128: 3269007124603041604
+      con status bar_129: -3893305271481271460
+      con status bar_13: -6309322585315554807
+      con status bar_130: -632221260897065867
+      con status bar_131: -2313834558578133788
+      con status bar_132: -8366782898702835826
+      con status bar_133: 9097775255345793613
+      con status bar_134: -8644924660467030069
+      con status bar_135: -7114792885133359971
+      con status bar_136: 3956077838903050534
+      con status bar_137: 3974782493659775192
+      con status bar_138: -7131885386290535289
+      con status bar_139: 2418651538349800286
+      con status bar_14: -8476685319587844141
+      con status bar_140: -722028750921163252
+      con status bar_141: -7490153851878856806
+      con status bar_142: -5109724831287478681
+      con status bar_143: 8491821840047641160
+      con status bar_144: -9032008490516241541
+      con status bar_145: 5883546418137841367
+      con status bar_146: -730231121427554088
+      con status bar_147: -6270885323610096776
+      con status bar_148: 6175529467566302878
+      con status bar_149: 7439277242825872065
+      con status bar_15: 7542996956736182116
+      con status bar_16: 377997607608498082
+      con status bar_17: 8248649996870132003
+      con status bar_18: 914894886184314544
+      con status bar_19: -2007395486700188956
+      con status bar_2: -7709422239061828418
+      con status bar_20: -2696704791667449637
+      con status bar_21: 8111956511564980523
+      con status bar_22: 3302623451493878734
+      con status bar_23: 3386129238183193922
+      con status bar_24: -90068465628711554
+      con status bar_25: -4648855042458702108
+      con status bar_26: 7589117335019386013
+      con status bar_27: -8270812329818564171
+      con status bar_28: -191742583267776773
+      con status bar_29: 7656900927702563841
+      con status bar_3: -3598299422062444251
+      con status bar_30: -7015614568805631420
+      con status bar_31: -4522966007504167268
+      con status bar_32: 1865392452109722363
+      con status bar_33: 4610229095043127156
+      con status bar_34: -1722550797926426516
+      con status bar_35: -8664927675138770193
+      con status bar_36: 6384691507013072185
+      con status bar_37: -654158591587472522
+      con status bar_38: 5017727762728275463
+      con status bar_39: 1426951663709230461
+      con status bar_4: -2599796737436194989
+      con status bar_40: -4585909684520320566
+      con status bar_41: 1723767819645885121
+      con status bar_42: -5638768143133890240
+      con status bar_43: 8329649090351112429
+      con status bar_44: 6359584578621082137
+      con status bar_45: -1608006264234988492
+      con status bar_46: 4193840565275107923
+      con status bar_47: 705913800877395398
+      con status bar_48: -2124932732032459803
+      con status bar_49: 883782124910825314
+      con status bar_5: 7507145279438396142
+      con status bar_50: 7194548073315808732
+      con status bar_51: -4540880152830994451
+      con status bar_52: -6423239026767469247
+      con status bar_53: 473329892863360728
+      con status bar_54: -3264777524085039136
+      con status bar_55: -2546009031625828726
+      con status bar_56: -3548764052967575013
+      con status bar_57: 3697342503375604921
+      con status bar_58: 3684706267859145574
+      con status bar_59: 7748248726676972994
+      con status bar_6: 3464611838997694483
+      con status bar_60: 1218214262658905304
+      con status bar_61: 4163476029469403905
+      con status bar_62: 2868417341440203624
+      con status bar_63: -9097528014285946530
+      con status bar_64: 7746193944758852365
+      con status bar_65: -8412488369400869024
+      con status bar_66: -1159966128569448899
+      con status bar_67: -1992934703831624231
+      con status bar_68: -7182809837553825430
+      con status bar_69: 4646812969894665831
+      con status bar_7: -7781142773255474040
+      con status bar_70: -4795003728857810960
+      con status bar_71: -7587337712654203898
+      con status bar_72: 3529438940844137995
+      con status bar_73: 1763781477706607098
+      con status bar_74: 7803257789449552029
+      con status bar_75: -4959921342742931636
+      con status bar_76: 1673850189549932811
+      con status bar_77: 4367702523369981880
+      con status bar_78: -6569054308024861978
+      con status bar_79: 1933774808863172759
+      con status bar_8: -185658819799552816
+      con status bar_80: 7067836855287581930
+      con status bar_81: 8674299636314243779
+      con status bar_82: -764709289860416817
+      con status bar_83: -4992455821610657652
+      con status bar_84: 1152017907021164555
+      con status bar_85: 4708369399631079078
+      con status bar_86: 7405233503942724161
+      con status bar_87: 15691297246425023
+      con status bar_88: -7256356503200085814
+      con status bar_89: 1991198054408834908
+      con status bar_9: 2214088860293492510
+      con status bar_90: 7477041207580749091
+      con status bar_91: -341608870982550424
+      con status bar_92: 5216152468643805402
+      con status bar_93: -5632160537599275436
+      con status bar_94: 1162815507439626390
+      con status bar_95: 1335229465992248541
+      con status bar_96: 6440898671827645615
+      con status bar_97: 4383441520749600203
+      con status bar_98: -8528979608174935199
+      con status bar_99: 3157746703086728647
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
