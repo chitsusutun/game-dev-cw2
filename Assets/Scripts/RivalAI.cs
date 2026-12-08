@@ -142,10 +142,9 @@ public class RivalAI : MonoBehaviour
             yield return null;
         }
 
-        // Award Rival Status points
         PlayerStats.IncreaseRivalStatus(statusPerTask);
 
-        // Check if Rival beat the player to 100!
+        // Check if Rival beat the player to 100
         if (PlayerStats.rivalStatus >= 100 && PlayerStats.status < 100)
         {
             TriggerRivalVictoryLoseState();
