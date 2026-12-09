@@ -9,6 +9,10 @@ public class PickpocketTarget : MonoBehaviour
     public float holdDuration = 1.5f;
     public int maxAttempts = 3;
 
+    [Header("Prompt")]
+    public string promptLabel = "Hold E";
+    public Vector3 promptOffset = new Vector3(0f, 1.2f, 0f);
+
     public static bool hasKeyCard = false;
 
     WorkerPatrol patrol;
@@ -32,7 +36,11 @@ public class PickpocketTarget : MonoBehaviour
         if (model == null) model = Schedule.GetModel<GameModel>();
 
         if (model != null && other.GetComponentInParent<CharacterController2D>() == model.player)
+        {
             playerInRange = true;
+            if (!hasKeyCard)
+                InteractionPromptUI.Instance?.Show(transform, promptLabel, promptOffset);
+        }
     }
 
     void OnTriggerExit2D(Collider2D other)
@@ -42,13 +50,17 @@ public class PickpocketTarget : MonoBehaviour
             playerInRange = false;
             holdTimer = 0f;
             wasCaughtThisHold = false;
+            InteractionPromptUI.Instance?.Hide(transform);
         }
     }
 
     void Update()
     {
         if (hasKeyCard || !playerInRange || Keyboard.current == null)
+        {
+            InteractionPromptUI.Instance?.Hide(transform);
             return;
+        }
 
         if (Keyboard.current.eKey.isPressed)
         {
@@ -62,6 +74,7 @@ public class PickpocketTarget : MonoBehaviour
                 wasCaughtThisHold = true;
                 holdTimer = 0f;
                 failedAttempts++;
+                InteractionPromptUI.Instance?.Hide(transform);
 
                 int remaining = maxAttempts - failedAttempts;
 
@@ -81,6 +94,9 @@ public class PickpocketTarget : MonoBehaviour
                 return;
             }
 
+            // Keep the 'E' prompt visible above the worker while actively pickpocketing
+            InteractionPromptUI.Instance?.Show(transform, promptLabel, promptOffset);
+
             holdTimer += Time.deltaTime;
             int pct = Mathf.Clamp(Mathf.RoundToInt((holdTimer / holdDuration) * 100f), 0, 100);
             TaskListManager.Instance?.SetObjectiveText($"Pickpocketing ID... {pct}% (Keep holding [E])");
@@ -88,6 +104,7 @@ public class PickpocketTarget : MonoBehaviour
             if (holdTimer >= holdDuration)
             {
                 hasKeyCard = true;
+                InteractionPromptUI.Instance?.Hide(transform);
                 TaskListManager.Instance?.SetObjectiveText("Got the Worker's ID! Walk up to the illuminated kitchen backdoor to enter.");
 
                 GameTaskTracker.StartTask("enter_kitchen", "Use the Worker's ID key card to enter the illuminated kitchen backdoor.");
@@ -98,6 +115,7 @@ public class PickpocketTarget : MonoBehaviour
         {
             // Player released [E], allowing a fresh attempt
             wasCaughtThisHold = false;
+            InteractionPromptUI.Instance?.Show(transform, promptLabel, promptOffset);
 
             if (holdTimer > 0f)
             {
@@ -108,5 +126,10 @@ public class PickpocketTarget : MonoBehaviour
                 );
             }
         }
+    }
+
+    void OnDisable()
+    {
+        InteractionPromptUI.Instance?.Hide(transform);
     }
 }

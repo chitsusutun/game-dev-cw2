@@ -1,6 +1,5 @@
 using System.Collections;
 using UnityEngine;
-using UnityEngine.InputSystem;
 using RPGM.Core;
 using RPGM.Gameplay;
 
@@ -20,91 +19,84 @@ public class SwanTaskController : MonoBehaviour
     [SerializeField] private RivalAI rivalAI;
 
     [Header("Interaction")]
-    [SerializeField] private float interactionDistance = 1.5f;
+    [SerializeField] private InteractableNPC countessSwanNPC;
+    [SerializeField] private InteractableNPC countSwanNPC;
 
     [Header("Reunion")]
     [SerializeField] private Vector2 countSwanStandOffset = new Vector2(0.8f, 0f);
     [SerializeField] private float countSwanWalkSpeed = 2f;
 
-    private GameModel model;
     private QuestStage stage = QuestStage.TalkToCountess;
     private bool sequenceRunning;
 
     private void Start()
     {
-        model = Schedule.GetModel<GameModel>();
-
         if (rivalAI == null)
             rivalAI = FindObjectOfType<RivalAI>();
+
+        // Auto-grab InteractableNPC from the Transforms if not manually assigned
+        if (countessSwanNPC == null && countessSwan != null)
+            countessSwanNPC = countessSwan.GetComponent<InteractableNPC>();
+
+        if (countSwanNPC == null && countSwan != null)
+            countSwanNPC = countSwan.GetComponent<InteractableNPC>();
+
+        if (countessSwanNPC != null)
+            countessSwanNPC.onInteract.AddListener(OnCountessInteract);
+
+        if (countSwanNPC != null)
+            countSwanNPC.onInteract.AddListener(OnCountInteract);
+
+        RefreshInteractables();
     }
 
     private void Update()
     {
-        if (sequenceRunning || stage == QuestStage.Finished)
-            return;
-
-        if (model == null)
-            model = Schedule.GetModel<GameModel>();
-
-        if (model == null || model.player == null)
-            return;
-
-        if (DialogueManager.Instance != null &&
-            DialogueManager.Instance.IsDialogueOpen)
+        // Keep interactable states synced in case Task 1 becomes active mid-scene
+        if (!sequenceRunning && stage != QuestStage.Finished)
         {
-            return;
-        }
-
-        if (!IsTask1Active())
-            return;
-
-        if (Keyboard.current == null ||
-            !Keyboard.current.eKey.wasPressedThisFrame)
-        {
-            return;
-        }
-
-        Transform target = GetCurrentTarget();
-
-        if (target == null)
-            return;
-
-        float distance = Vector2.Distance(
-            model.player.transform.position,
-            target.position
-        );
-
-        if (distance > interactionDistance)
-            return;
-
-        switch (stage)
-        {
-            case QuestStage.TalkToCountess:
-                StartCoroutine(FirstCountessConversation());
-                break;
-
-            case QuestStage.TalkToCount:
-                StartCoroutine(CountConversationAndReunion());
-                break;
-
-            case QuestStage.ReturnToCountess:
-                StartCoroutine(FinalCountessConversation());
-                break;
+            RefreshInteractables();
         }
     }
 
-    private Transform GetCurrentTarget()
+    private void RefreshInteractables()
     {
-        if (stage == QuestStage.TalkToCountess ||
-            stage == QuestStage.ReturnToCountess)
+        bool taskActive = IsTask1Active() && !sequenceRunning;
+
+        if (countessSwanNPC != null)
         {
-            return countessSwan;
+            countessSwanNPC.canInteract = taskActive &&
+                (stage == QuestStage.TalkToCountess || stage == QuestStage.ReturnToCountess);
         }
 
-        if (stage == QuestStage.TalkToCount)
-            return countSwan;
+        if (countSwanNPC != null)
+        {
+            countSwanNPC.canInteract = taskActive && (stage == QuestStage.TalkToCount);
+        }
+    }
 
-        return null;
+    private void OnCountessInteract()
+    {
+        if (sequenceRunning || !IsTask1Active()) return;
+
+        if (stage == QuestStage.TalkToCountess)
+        {
+            StartCoroutine(FirstCountessConversation());
+        }
+        else if (stage == QuestStage.ReturnToCountess)
+        {
+            StartCoroutine(FinalCountessConversation());
+        }
+    }
+
+    private void OnCountInteract()
+    {
+        if (sequenceRunning || !IsTask1Active()) return;
+
+        if (stage == QuestStage.TalkToCount)
+        {
+            StartCoroutine(CountConversationAndReunion());
+        }
     }
 
     private bool IsTask1Active()
@@ -124,6 +116,7 @@ public class SwanTaskController : MonoBehaviour
             yield break;
 
         sequenceRunning = true;
+        RefreshInteractables();
 
         yield return PlayLines(
             new string[] { "Con", "Countess Swan", "Countess Swan", "Countess Swan",
@@ -157,6 +150,7 @@ public class SwanTaskController : MonoBehaviour
         SetObjective("Find Count Swan and speak to him.");
 
         sequenceRunning = false;
+        RefreshInteractables();
     }
 
     private IEnumerator CountConversationAndReunion()
@@ -165,14 +159,12 @@ public class SwanTaskController : MonoBehaviour
             yield break;
 
         sequenceRunning = true;
+        RefreshInteractables();
 
         yield return PlayLines(
-            new string[] { "Con", "Count Swan", "Count Swan", "Con",
-                "Count Swan", "Count Swan", "Con", "Count Swan",
-                "Con", "Count Swan", "Con", "Count Swan",
-                "Con", "Count Swan", "Con", "Count Swan",
-                "Con", "Count Swan", "Con", "Count Swan",
-                "Count Swan" },
+            new string[] { "Con", "Count Swan", "Count Swan", "Con", "Count Swan", "Con", "Con", "Count Swan",
+            "Con", "Count Swan", "Con", "Con","Con","Con", "Count Swan", "Con", "Count Swan", "Con", "Count Swan", 
+            "Con", "Con", "Count Swan", "Con", "Con", "Con", "Count Swan", "Con", "Count Swan"},
 
             new string[]
             {
@@ -181,22 +173,29 @@ public class SwanTaskController : MonoBehaviour
                 "What do you want?",
                 "I just wanted to talk to you about Countess Swan.",
                 "Good god. That is the one thing I do not want to talk about.",
-                "Great. And now she's telling people about it.",
                 "No, wait! Sir, I have some advice that may help your situation.",
-                "Really?",
                 "Countess Swan has already informed me about what happened between you two.",
-                "I never thought she would do this to me.",
+                "Great. And now she's telling people about it.",
                 "It's a good thing she did, because I happen to be a licensed marriage counsellor.",
+                "Really?",
                 "...",
-                "Yes. Forget about that. My point is, I have a sure way to bring you two back together.",
+                "Yes.", 
+                "Forget about that. My point is, I have a sure way to bring you two back together.",
                 "You do love the Countess, don't you?",
-                "So you would like to stay married to her, correct?",
                 "Of course I do. That's why I married her.",
+                "So you would like to stay married to her, correct?",
+                "Yes, I would. I never thought she would do this to me.",
                 "The first thing you should know is that she doesn't even care about the other guy.",
                 "So what? Why did she do that to me?",
-                "I have an answer for that too! Swans are biologically designed to desire more than one mate. It's for reproduction!",
+                "I have an answer for that too! Swans are biologically designed to desire more than one mate (this is not true).", 
+                "It's for reproduction!",
                 "Is that really true?",
-                "So it was out of her control? And she still loves me?"
+                "Of course it is! (It is not).",
+                "This is only because of biology; it is not her fault.",
+                "And, it has nothing to do with you, or her feelings for you.",
+                "So it was out of her control? And she still loves me?",
+                "Yes!",
+                "Thank you so much, I feel so much better now!"
             }
         );
 
@@ -235,6 +234,7 @@ public class SwanTaskController : MonoBehaviour
         SetObjective("Speak to Countess Swan again.");
 
         sequenceRunning = false;
+        RefreshInteractables();
     }
 
     private IEnumerator FinalCountessConversation()
@@ -243,6 +243,7 @@ public class SwanTaskController : MonoBehaviour
             yield break;
 
         sequenceRunning = true;
+        RefreshInteractables();
 
         yield return PlayLine("Con", "So, how'd it go?");
         yield return PlayLine("Countess Swan", "It went amazing.");
@@ -289,6 +290,7 @@ public class SwanTaskController : MonoBehaviour
 
         stage = QuestStage.Finished;
         sequenceRunning = false;
+        RefreshInteractables();
     }
 
     private IEnumerator PlayLines(string[] speakers, string[] messages)
@@ -351,5 +353,14 @@ public class SwanTaskController : MonoBehaviour
     {
         if (TaskListManager.Instance != null)
             TaskListManager.Instance.SetObjectiveText(message);
+    }
+
+    private void OnDestroy()
+    {
+        if (countessSwanNPC != null)
+            countessSwanNPC.onInteract.RemoveListener(OnCountessInteract);
+
+        if (countSwanNPC != null)
+            countSwanNPC.onInteract.RemoveListener(OnCountInteract);
     }
 }
