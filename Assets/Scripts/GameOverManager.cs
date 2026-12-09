@@ -18,12 +18,19 @@ public class GameOverManager : MonoBehaviour
     [Header("Scene Settings")]
     public string homeSceneName = "HomeScreen";
 
-    GameModel model;
-    bool isGameOver;
+    private GameModel model;
+    private bool isGameOver;
 
-    void Awake()
+    private const string AlleyPickpocketDescription =
+        "The worker caught you reaching for their ID.";
+
+    private const string SwanTaskDescription =
+        "Count Swan saw through your lie.";
+
+    private void Awake()
     {
         Instance = this;
+
         if (gameOverPanel != null)
             gameOverPanel.SetActive(false);
 
@@ -31,15 +38,19 @@ public class GameOverManager : MonoBehaviour
             homeButton.onClick.AddListener(ReturnToHome);
     }
 
-    void Start()
+    private void Start()
     {
         model = Schedule.GetModel<GameModel>();
     }
 
-    /// Displays the Game Over panel with a specific reason subtitle and freezes gameplay.
+    /// <summary>
+    /// Shows Game Over with the supplied description and freezes gameplay.
+    /// </summary>
     public void TriggerGameOver(string reasonSubtitle)
     {
-        if (isGameOver) return;
+        if (isGameOver)
+            return;
+
         isGameOver = true;
 
         if (subtitleText != null)
@@ -48,25 +59,48 @@ public class GameOverManager : MonoBehaviour
         if (gameOverPanel != null)
             gameOverPanel.SetActive(true);
 
-        // Freeze all movement, timers, and animations
         Time.timeScale = 0f;
 
-        // Lock player controls
-        if (model == null) model = Schedule.GetModel<GameModel>();
+        if (model == null)
+            model = Schedule.GetModel<GameModel>();
+
         if (model != null && model.input != null)
             model.input.ChangeState(InputController.State.DialogControl);
     }
 
+    /// <summary>
+    /// Call when a worker catches Con pickpocketing their ID in the alley.
+    /// </summary>
+    public void TriggerAlleyPickpocketCaught()
+    {
+        TriggerGameOver(AlleyPickpocketDescription);
+    }
+
+    /// <summary>
+    /// Call when Con's lie is exposed during the Countess Swan task.
+    /// </summary>
+    public void TriggerSwanTaskLieExposed()
+    {
+        TriggerGameOver(SwanTaskDescription);
+    }
+
     public void ReturnToHome()
     {
+        Time.timeScale = 1f;
         HomeScreenManager.ResetGameState();
 
         if (!string.IsNullOrEmpty(homeSceneName))
             SceneManager.LoadScene(homeSceneName);
     }
 
-    void OnDestroy()
+    private void OnDestroy()
     {
         Time.timeScale = 1f;
+
+        if (homeButton != null)
+            homeButton.onClick.RemoveListener(ReturnToHome);
+
+        if (Instance == this)
+            Instance = null;
     }
 }
