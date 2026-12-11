@@ -7,7 +7,6 @@ public class HomeScreenManager : MonoBehaviour
 
     void Start()
     {
-        // Ensure time is never frozen on the home screen
         Time.timeScale = 1f;
     }
 
@@ -19,18 +18,22 @@ public class HomeScreenManager : MonoBehaviour
 
     public static void ResetGameState()
     {
-        // Restore normal game speed
         Time.timeScale = 1f;
 
-        // Reset all static progress and cutscene flags
+        // Reset all static progress, quest stages, and cutscene flags
         PickpocketTarget.hasKeyCard = false;
-        AlleyOpening.hasPlayed = false;
-        KitchenArrival.hasPlayed = false;
+        PlayerStats.ResetStats();
 
-        // Destroy the persistent task tracker so a fresh one initializes in the new game
+        // Destroy the auto-spawned persistent task tracker so a fresh one initializes in the new game
         if (GameTaskTracker.Instance != null)
         {
             Destroy(GameTaskTracker.Instance.gameObject);
+        }
+
+        // Destroy the auto-spawned background rival tracker so it doesn't run on the Home Screen
+        if (RivalBackgroundTracker.Instance != null)
+        {
+            Destroy(RivalBackgroundTracker.Instance.gameObject);
         }
     }
 }

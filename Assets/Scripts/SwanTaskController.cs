@@ -5,14 +5,6 @@ using RPGM.Gameplay;
 
 public class SwanTaskController : MonoBehaviour
 {
-    private enum QuestStage
-    {
-        TalkToCountess,
-        TalkToCount,
-        ReturnToCountess,
-        Finished
-    }
-
     [Header("Characters")]
     [SerializeField] private Transform countessSwan;
     [SerializeField] private Transform countSwan;
@@ -26,7 +18,6 @@ public class SwanTaskController : MonoBehaviour
     [SerializeField] private Vector2 countSwanStandOffset = new Vector2(0.8f, 0f);
     [SerializeField] private float countSwanWalkSpeed = 2f;
 
-    private QuestStage stage = QuestStage.TalkToCountess;
     private bool sequenceRunning;
 
     private void Start()
@@ -47,13 +38,24 @@ public class SwanTaskController : MonoBehaviour
         if (countSwanNPC != null)
             countSwanNPC.onInteract.AddListener(OnCountInteract);
 
+        // Keep Count Swan beside Countess Swan if the scene reloads after their reunion
+        if ((PlayerStats.swanQuestStage == PlayerStats.SwanQuestStage.ReturnToCountess ||
+             PlayerStats.swanQuestStage == PlayerStats.SwanQuestStage.Finished) &&
+            countSwan != null && countessSwan != null)
+        {
+            Vector3 reunionPosition = countessSwan.position +
+                new Vector3(countSwanStandOffset.x, countSwanStandOffset.y, 0f);
+            reunionPosition.z = countSwan.position.z;
+            countSwan.position = reunionPosition;
+        }
+
         RefreshInteractables();
     }
 
     private void Update()
     {
         // Keep interactable states synced in case Task 1 becomes active mid-scene
-        if (!sequenceRunning && stage != QuestStage.Finished)
+        if (!sequenceRunning && PlayerStats.swanQuestStage != PlayerStats.SwanQuestStage.Finished)
         {
             RefreshInteractables();
         }
@@ -66,12 +68,14 @@ public class SwanTaskController : MonoBehaviour
         if (countessSwanNPC != null)
         {
             countessSwanNPC.canInteract = taskActive &&
-                (stage == QuestStage.TalkToCountess || stage == QuestStage.ReturnToCountess);
+                (PlayerStats.swanQuestStage == PlayerStats.SwanQuestStage.TalkToCountess ||
+                 PlayerStats.swanQuestStage == PlayerStats.SwanQuestStage.ReturnToCountess);
         }
 
         if (countSwanNPC != null)
         {
-            countSwanNPC.canInteract = taskActive && (stage == QuestStage.TalkToCount);
+            countSwanNPC.canInteract = taskActive &&
+                (PlayerStats.swanQuestStage == PlayerStats.SwanQuestStage.TalkToCount);
         }
     }
 
@@ -79,11 +83,11 @@ public class SwanTaskController : MonoBehaviour
     {
         if (sequenceRunning || !IsTask1Active()) return;
 
-        if (stage == QuestStage.TalkToCountess)
+        if (PlayerStats.swanQuestStage == PlayerStats.SwanQuestStage.TalkToCountess)
         {
             StartCoroutine(FirstCountessConversation());
         }
-        else if (stage == QuestStage.ReturnToCountess)
+        else if (PlayerStats.swanQuestStage == PlayerStats.SwanQuestStage.ReturnToCountess)
         {
             StartCoroutine(FinalCountessConversation());
         }
@@ -93,7 +97,7 @@ public class SwanTaskController : MonoBehaviour
     {
         if (sequenceRunning || !IsTask1Active()) return;
 
-        if (stage == QuestStage.TalkToCount)
+        if (PlayerStats.swanQuestStage == PlayerStats.SwanQuestStage.TalkToCount)
         {
             StartCoroutine(CountConversationAndReunion());
         }
@@ -146,7 +150,7 @@ public class SwanTaskController : MonoBehaviour
 
         HideDialogue();
 
-        stage = QuestStage.TalkToCount;
+        PlayerStats.swanQuestStage = PlayerStats.SwanQuestStage.TalkToCount;
         SetObjective("Find Count Swan and speak to him.");
 
         sequenceRunning = false;
@@ -230,7 +234,7 @@ public class SwanTaskController : MonoBehaviour
 
         HideDialogue();
 
-        stage = QuestStage.ReturnToCountess;
+        PlayerStats.swanQuestStage = PlayerStats.SwanQuestStage.ReturnToCountess;
         SetObjective("Speak to Countess Swan again.");
 
         sequenceRunning = false;
@@ -284,11 +288,11 @@ public class SwanTaskController : MonoBehaviour
 
         PlayerStats.IncreaseStatus(20);
         GameTaskTracker.CompleteTask("task1", true);
-        GameTaskTracker.StartTask("task2", "Speak to Lord Lion", true);
+        GameTaskTracker.StartTask("task2", "Help Lord Lion", true);
 
         SetObjective("Speak to Lord Lion.");
 
-        stage = QuestStage.Finished;
+        PlayerStats.swanQuestStage = PlayerStats.SwanQuestStage.Finished;
         sequenceRunning = false;
         RefreshInteractables();
     }

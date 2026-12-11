@@ -6,31 +6,42 @@ using RPGM.Core;
 using RPGM.Gameplay;
 using RPGM.UI;
 
-
 public class RivalAI : MonoBehaviour
 {
+    public static RivalAI ActiveInstance { get; private set; }
+
     [Header("Movement & Waypoints")]
     public Transform[] partyWaypoints;      // near banquet guests/tables
     public float moveSpeed = 2.5f;
     public float workDuration = 4.0f;       // Seconds spent at each table before earning status
 
     [Header("Status Progression")]
-    public int statusPerTask = 2;          // Points gained each time Rival finishes at a table
+    public int statusPerTask = 5;          // Points gained each time Rival finishes at a table
     public Slider rivalStatusSlider;        // Rival UI Slider here to auto-update
 
     [Header("Obstacle Avoidance")]
     public string obstacleTag = "Obstacle"; // Walls/Tables layer in Inspector
     public float avoidDistance = 1.2f;
 
-
     [Header("Story Engine Modifiers")]
-    private bool isActivated = false;
     private float speedMultiplier = 1f;
-    private bool isFrozen = false;
 
     private int currentWaypointIndex = 0;
     private bool isWorking = false;
     private GameModel model;
+
+    private bool IsFrozen => Time.time < PlayerStats.rivalFrozenUntil;
+
+    private void OnEnable()
+    {
+        ActiveInstance = this;
+    }
+
+    private void OnDisable()
+    {
+        if (ActiveInstance == this)
+            ActiveInstance = null;
+    }
 
     void Start()
     {
@@ -42,11 +53,25 @@ public class RivalAI : MonoBehaviour
             rivalStatusSlider.maxValue = 100;
             rivalStatusSlider.value = PlayerStats.rivalStatus;
         }
+
+        // If returning to the Banquet scene after Rival was already activated, resume immediately
+        if (PlayerStats.rivalActivated)
+        {
+            gameObject.SetActive(true);
+            RivalBackgroundTracker.EnsureExists();
+
+            if (partyWaypoints != null && partyWaypoints.Length > 0)
+            {
+                PickNextWaypoint();
+            }
+        }
     }
 
     public void ActivateRivalAI()
     {
-        isActivated = true;
+        PlayerStats.rivalActivated = true;
+        RivalBackgroundTracker.EnsureExists();
+
         if (partyWaypoints != null && partyWaypoints.Length > 0)
         {
             PickNextWaypoint();
@@ -62,7 +87,7 @@ public class RivalAI : MonoBehaviour
         }
 
         // Do not move if not activated yet, currently working at a table, frozen, or if player is in dialogue
-        if (!isActivated || isWorking || isFrozen || IsDialogueActive())
+        if (!PlayerStats.rivalActivated || isWorking || IsFrozen || IsDialogueActive())
             return;
 
         if (partyWaypoints == null || partyWaypoints.Length == 0)
@@ -127,15 +152,16 @@ public class RivalAI : MonoBehaviour
         }
         return false;
     }
+
     private IEnumerator PerformPartyTask()
     {
         isWorking = true;
 
-        // Wait while "helping" a guest (pauses timer if dialogue opens)
+        // Wait while "helping" a guest (pauses timer if dialogue opens or rival is frozen)
         float timer = 0f;
         while (timer < workDuration)
         {
-            if (!IsDialogueActive() && !isFrozen)
+            if (!IsDialogueActive() && !IsFrozen)
             {
                 timer += Time.deltaTime * speedMultiplier;
             }
@@ -171,22 +197,13 @@ public class RivalAI : MonoBehaviour
         currentWaypointIndex = nextIndex;
     }
 
-    // --- STORY ENGINE HOOKS (Call these from your Boast / Humble dialogue choices) ---
+    // --- STORY ENGINE HOOKS ---
 
-    // Example: When Con boasts/trash-talks, freeze Rival temporarily
     public void FreezeRival(float duration)
     {
-        StartCoroutine(FreezeRoutine(duration));
+        PlayerStats.rivalFrozenUntil = Mathf.Max(PlayerStats.rivalFrozenUntil, Time.time + duration);
     }
 
-    private IEnumerator FreezeRoutine(float duration)
-    {
-        isFrozen = true;
-        yield return new WaitForSeconds(duration);
-        isFrozen = false;
-    }
-
-    // Example: Slow Rival down (0.5f = 50% speed) or speed him up (1.3f = 130% speed)
     public void ModifyRivalSpeed(float multiplier, float duration)
     {
         StartCoroutine(SpeedRoutine(multiplier, duration));

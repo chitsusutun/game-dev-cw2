@@ -11,9 +11,6 @@ public class KitchenArrival : MonoBehaviour
     GameModel model;
     bool advanceRequested;
 
-    public static bool hasPlayed = false;
-
-
     string[] kitchenLines = new string[]
     {
         "I am greater than any animal alive!",
@@ -21,11 +18,11 @@ public class KitchenArrival : MonoBehaviour
         "All I have to do is charm everyone, and then I can become the animalistocrat I always dreamt of being!"
     };
 
-void Awake()
+    void Awake()
     {
         SetObjectiveText("");
 
-        if (hasPlayed || GameTaskTracker.IsTaskCompleted("enter_kitchen"))
+        if (PlayerStats.kitchenArrivalPlayed || GameTaskTracker.IsTaskCompleted("enter_kitchen"))
         {
             return;
         }
@@ -37,7 +34,7 @@ void Awake()
 
         model = Schedule.GetModel<GameModel>();
 
-        if (hasPlayed || GameTaskTracker.IsTaskCompleted("enter_kitchen"))
+        if (PlayerStats.kitchenArrivalPlayed || GameTaskTracker.IsTaskCompleted("enter_kitchen"))
         {
             if (model != null && model.input != null)
                 model.input.ChangeState(InputController.State.CharacterControl);
@@ -51,15 +48,14 @@ void Awake()
             yield break;
         }
 
-        hasPlayed = true;
+        PlayerStats.kitchenArrivalPlayed = true;
         LockPlayerMovement();
 
-        // 1. Con's opening monologue
         for (int i = 0; i < kitchenLines.Length; i++)
         {
             yield return ShowDialogueLine("Con", kitchenLines[i]);
         }
-        
+
         DialogueManager.Instance.Hide();
 
         GameTaskTracker.CompleteTask("enter_kitchen");
@@ -70,6 +66,7 @@ void Awake()
         GameTaskTracker.StartTask("explore_kitchen", "Explore the kitchen and find a way to enter the party.");
         SetObjectiveText("Explore the kitchen and find a way to enter the party.");
     }
+
     void LockPlayerMovement()
     {
         if (model == null)
@@ -98,9 +95,6 @@ void Awake()
 
     public void SetObjectiveText(string message)
     {
-        bool hasText = !string.IsNullOrEmpty(message);
-
         TaskListManager.Instance?.SetObjectiveText(message);
-
     }
 }

@@ -6,12 +6,11 @@ using RPGM.Core;
 using RPGM.Gameplay;
 using RPGM.UI;
 
-
 public class BanquetEntry : MonoBehaviour
 {
     [Header("Story Engine & Cutscene References")]
     public GameObject rivalChicken;
-    public GameObject rivalStatusBarUI;     
+    public GameObject rivalStatusBarUI;
     public Transform conMeetPoint;          // Where Con stops near the Swan
     public Transform rivalMeetPoint;        // Where Rival meets Con
     public Transform rivalExitPoint;        // Off-screen or across the hall where Rival runs off
@@ -20,16 +19,16 @@ public class BanquetEntry : MonoBehaviour
     GameModel model;
     bool advanceRequested;
 
-    public static bool hasPlayed = false;
-
     void Awake()
     {
         SetObjectiveText("");
 
-        if (rivalStatusBarUI != null)
-            rivalStatusBarUI.SetActive(false);
+        bool alreadyPlayed = PlayerStats.banquetEntryPlayed || GameTaskTracker.IsTaskCompleted("explore_kitchen");
 
-        if (hasPlayed || GameTaskTracker.IsTaskCompleted("explore_kitchen"))
+        if (rivalStatusBarUI != null)
+            rivalStatusBarUI.SetActive(alreadyPlayed);
+
+        if (alreadyPlayed)
         {
             return;
         }
@@ -41,7 +40,7 @@ public class BanquetEntry : MonoBehaviour
 
         model = Schedule.GetModel<GameModel>();
 
-        if (hasPlayed || GameTaskTracker.IsTaskCompleted("explore_kitchen"))
+        if (PlayerStats.banquetEntryPlayed || GameTaskTracker.IsTaskCompleted("explore_kitchen"))
         {
             if (model != null && model.input != null)
                 model.input.ChangeState(InputController.State.CharacterControl);
@@ -55,7 +54,7 @@ public class BanquetEntry : MonoBehaviour
             yield break;
         }
 
-        hasPlayed = true;
+        PlayerStats.banquetEntryPlayed = true;
         LockPlayerMovement();
 
         // Con enters the banquet hall & notices Swan crying
@@ -87,7 +86,6 @@ public class BanquetEntry : MonoBehaviour
             rivalMove = StartCoroutine(MoveCharacterTo(rivalChicken.transform, rivalMeetPoint.position, cutsceneWalkSpeed));
         }
 
-        // Wait until BOTH characters finish walking to their meet points
         if (conMove != null) yield return conMove;
         if (rivalMove != null) yield return rivalMove;
 
@@ -111,7 +109,6 @@ public class BanquetEntry : MonoBehaviour
         if (rivalStatusBarUI != null)
             rivalStatusBarUI.SetActive(true);
 
-
         // Con's final reaction before gameplay resumes
         yield return ShowDialogueLine("Con", "What the heck! I can't let him win! they won't let 2 chickens become animalistocrats!");
         yield return ShowDialogueLine("Con", "I have to be the first and only chicken to become an animalistocrat!");
@@ -126,15 +123,12 @@ public class BanquetEntry : MonoBehaviour
         if (model != null && model.input != null)
             model.input.ChangeState(InputController.State.CharacterControl);
 
-        // activate rival movement & progression
         if (rivalChicken != null)
         {
             var ai = rivalChicken.GetComponent<RivalAI>();
             if (ai != null) ai.ActivateRivalAI();
             else Debug.LogError("[BanquetEntry] RivalAI component missing on rivalChicken!");
         }
-
-        // ACTIVATE STATUS BARS
 
         GameTaskTracker.StartTask("task1", "Help Countess Swan");
         SetObjectiveText("Help Countess Swan");

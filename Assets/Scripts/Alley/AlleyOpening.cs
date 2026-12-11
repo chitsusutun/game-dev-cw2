@@ -8,8 +8,6 @@ using RPGM.UI;
 
 public class AlleyOpening : MonoBehaviour
 {
-    public static bool hasPlayed = false;
-
     [Header("Actors")]
     public Transform workerTransform;
     public Transform doorSpawnPoint;
@@ -38,8 +36,7 @@ public class AlleyOpening : MonoBehaviour
     {
         SetObjectiveText("");
 
-        // If the cutscene already played earlier, place the worker at the wall and skip hiding
-        if (hasPlayed || GameTaskTracker.IsTaskCompleted("pickpocket_id"))
+        if (PlayerStats.alleyOpeningPlayed || GameTaskTracker.IsTaskCompleted("pickpocket_id"))
         {
             if (workerTransform != null)
             {
@@ -57,7 +54,6 @@ public class AlleyOpening : MonoBehaviour
             return;
         }
 
-        // First visit: hide the worker until their cutscene cue
         if (workerTransform != null)
         {
             workerTransform.gameObject.SetActive(false);
@@ -67,13 +63,11 @@ public class AlleyOpening : MonoBehaviour
 
     IEnumerator Start()
     {
-        // Wait one frame so DialogueManager.Awake() and GameModel finish initializing
         yield return null;
 
         model = Schedule.GetModel<GameModel>();
 
-        // Skip the opening cutscene if the player is returning to the alley
-        if (hasPlayed || GameTaskTracker.IsTaskCompleted("pickpocket_id"))
+        if (PlayerStats.alleyOpeningPlayed || GameTaskTracker.IsTaskCompleted("pickpocket_id"))
         {
             if (model != null && model.input != null)
                 model.input.ChangeState(InputController.State.CharacterControl);
@@ -87,16 +81,14 @@ public class AlleyOpening : MonoBehaviour
             yield break;
         }
 
-        hasPlayed = true;
+        PlayerStats.alleyOpeningPlayed = true;
         LockPlayerMovement();
 
-        // Con's opening monologue
         for (int i = 0; i < conIntroLines.Length; i++)
         {
             yield return ShowDialogueLine("Con", conIntroLines[i]);
         }
 
-        // Worker dashes out of the kitchen door and stops at wallStopPoint
         if (workerTransform != null && doorSpawnPoint != null && wallStopPoint != null)
         {
             LockPlayerMovement();
@@ -123,22 +115,18 @@ public class AlleyOpening : MonoBehaviour
             workerTransform.position = targetPos;
         }
 
-        // Worker complains at the wall
         yield return ShowDialogueLine("Worker", "I hate my job!");
 
-        // Con's thought
         yield return ShowDialogueLine(
             "Con (Thought)",
             "This animal is a worker at this party! I could use this to gain entry to the kitchen."
         );
 
-        // Close dialogue and restore player movement
         DialogueManager.Instance.Hide();
 
         if (model != null && model.input != null)
             model.input.ChangeState(InputController.State.CharacterControl);
 
-        // Display bottom objective and register task (GameTaskTracker automatically updates TaskListManager)
         SetObjectiveText("Task: Approach the Worker and hold [E] while they aren't looking to pickpocket their ID.");
         GameTaskTracker.StartTask("pickpocket_id", "Pickpocket the Worker's ID by holding [E] while they aren't looking.");
 
@@ -174,8 +162,6 @@ public class AlleyOpening : MonoBehaviour
 
     public void SetObjectiveText(string message)
     {
-        bool hasText = !string.IsNullOrEmpty(message);
-
         TaskListManager.Instance?.SetObjectiveText(message);
     }
 }
