@@ -13,7 +13,12 @@ public class GameTaskTracker : MonoBehaviour
         public bool isCompleted;
     }
 
-    // Stores all tasks by a unique taskId (e.g. "pickpocket_id", "enter_kitchen")
+    [System.Serializable]
+    private class TaskSaveWrapper
+    {
+        public List<TaskRecord> tasks = new List<TaskRecord>();
+    }
+
     readonly Dictionary<string, TaskRecord> taskRecords = new Dictionary<string, TaskRecord>();
 
     void Awake()
@@ -28,7 +33,6 @@ public class GameTaskTracker : MonoBehaviour
         DontDestroyOnLoad(gameObject);
     }
 
-    // Registers a task as active (not yet completed) and updates the UI TaskListManager if present.
     public static void StartTask(string taskId, string description, bool showPopup = true)
     {
         if (Instance == null)
@@ -67,7 +71,6 @@ public class GameTaskTracker : MonoBehaviour
         }
     }
 
-    // Checks whether a specific task has been completed.
     public static bool IsTaskCompleted(string taskId)
     {
         if (Instance == null || string.IsNullOrEmpty(taskId))
@@ -76,12 +79,52 @@ public class GameTaskTracker : MonoBehaviour
         return Instance.taskRecords.TryGetValue(taskId, out TaskRecord record) && record.isCompleted;
     }
 
-    // Returns all active and completed tasks (useful if rebuilding the UI Task List in a new scene).
     public static IEnumerable<TaskRecord> GetAllTasks()
     {
         if (Instance == null)
             return System.Array.Empty<TaskRecord>();
 
         return Instance.taskRecords.Values;
+    }
+
+    // --- SAVE / LOAD HELPERS ---
+
+    public static string ExportTasksJson()
+    {
+        TaskSaveWrapper wrapper = new TaskSaveWrapper();
+        if (Instance != null)
+        {
+            foreach (TaskRecord record in Instance.taskRecords.Values)
+            {
+                wrapper.tasks.Add(record);
+            }
+        }
+        return JsonUtility.ToJson(wrapper);
+    }
+
+    public static void ImportTasksJson(string json, bool syncUI = true)
+    {
+        if (Instance == null)
+        {
+            var go = new GameObject("GameTaskTracker");
+            go.AddComponent<GameTaskTracker>();
+        }
+
+        Instance.taskRecords.Clear();
+
+        if (!string.IsNullOrEmpty(json))
+        {
+            TaskSaveWrapper wrapper = JsonUtility.FromJson<TaskSaveWrapper>(json);
+            if (wrapper != null && wrapper.tasks != null)
+            {
+                foreach (TaskRecord record in wrapper.tasks)
+                {
+                    Instance.taskRecords[record.taskId] = record;
+                }
+            }
+        }
+
+        if (syncUI && TaskListManager.Instance != null)
+            TaskListManager.Instance.SyncFromTracker(false);
     }
 }

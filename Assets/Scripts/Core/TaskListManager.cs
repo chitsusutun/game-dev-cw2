@@ -196,8 +196,9 @@ public class TaskListManager : MonoBehaviour
         taskListBodyText.text = activeCount > 0 ? sb.ToString() : "No active tasks.";
     }
 
-    void OnDestroy()
+    private void OnDestroy()
     {
-        Time.timeScale = 1f;
+        if (Instance == this)
+            Instance = null;
     }
 }
