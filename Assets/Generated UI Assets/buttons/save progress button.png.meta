@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: a82a1859b7fc0467eaf3f66e9570f079
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3645334937658132379
+    second: save progress button_0
+  - first:
+      213: 5065634750223213023
+    second: save progress button_1
+  - first:
+      213: -5390596680456401626
+    second: save progress button_2
+  - first:
+      213: 1874133235209014465
+    second: save progress button_3
+  - first:
+      213: -8988738458868550495
+    second: save progress button_4
+  - first:
+      213: -74641017170471754
+    second: save progress button_5
+  - first:
+      213: -1831295947132056820
+    second: save progress button_6
+  - first:
+      213: -2039669283854761933
+    second: save progress button_7
+  - first:
+      213: 7617720275839071815
+    second: save progress button_8
+  - first:
+      213: -4085489436682968483
+    second: save progress button_9
+  - first:
+      213: 156472565561577466
+    second: save progress button_10
+  - first:
+      213: 7957890960359054480
+    second: save progress button_11
+  - first:
+      213: -8471051067064286571
+    second: save progress button_12
+  - first:
+      213: 8104836727732292982
+    second: save progress button_13
+  - first:
+      213: 7429070706599421208
+    second: save progress button_14
+  - first:
+      213: -6661056813618573615
+    second: save progress button_15
+  - first:
+      213: 7277758323543702330
+    second: save progress button_16
+  - first:
+      213: 4304630034628050248
+    second: save progress button_17
+  - first:
+      213: -6665488461613314787
+    second: save progress button_18
+  - first:
+      213: -2052926243115260812
+    second: save progress button_19
+  - first:
+      213: -5507043094660726920
+    second: save progress button_20
+  - first:
+      213: -1570829266918047701
+    second: save progress button_21
+  - first:
+      213: -6860979275386119476
+    second: save progress button_22
+  - first:
+      213: 6954824374920583486
+    second: save progress button_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: save progress button_0
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 0
+        width: 2043
+        height: 704
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b970f6edfc4d69230800000000000000
+      internalID: 3645334937658132379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: save progress button_1
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 677
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd1ede867ffbc4640800000000000000
+      internalID: 5065634750223213023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: save progress button_2
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 632
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d0ff531e0c035b0800000000000000
+      internalID: -5390596680456401626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: save progress button_3
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 614
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc03627f32420a10800000000000000
+      internalID: 1874133235209014465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: save progress button_4
+      rect:
+        serializedVersion: 2
+        x: 1896
+        y: 626
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a47f3cfef5914380800000000000000
+      internalID: -8988738458868550495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: save progress button_5
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 620
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b451ede362d6fef0800000000000000
+      internalID: -74641017170471754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: save progress button_6
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 619
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0bc498e90ee596e0800000000000000
+      internalID: -1831295947132056820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: save progress button_7
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 612
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 330cf8cc793a1b3e0800000000000000
+      internalID: -2039669283854761933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: save progress button_8
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 619
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 746bdaffa3497b960800000000000000
+      internalID: 7617720275839071815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: save progress button_9
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 618
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d52a6e0d00d6d47c0800000000000000
+      internalID: -4085489436682968483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: save progress button_10
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 616
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aff446728f6eb2200800000000000000
+      internalID: 156472565561577466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: save progress button_11
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 610
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c5e7d6aab107e60800000000000000
+      internalID: 7957890960359054480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: save progress button_12
+      rect:
+        serializedVersion: 2
+        x: 1733
+        y: 616
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5928071afe7c07a80800000000000000
+      internalID: -8471051067064286571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: save progress button_13
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 610
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67dc507001a2a7070800000000000000
+      internalID: 8104836727732292982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: save progress button_14
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 609
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8156e1e527c591760800000000000000
+      internalID: 7429070706599421208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: save progress button_15
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 616
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dec19bae1c2f83a0800000000000000
+      internalID: -6661056813618573615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: save progress button_16
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 602
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3bf6f3d2aacff460800000000000000
+      internalID: 7277758323543702330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: save progress button_17
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 612
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84d7b77a53e1dbb30800000000000000
+      internalID: 4304630034628050248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: save progress button_18
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 595
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1dc2173f8d6f73a0800000000000000
+      internalID: -6665488461613314787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: save progress button_19
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 596
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474a901757a8283e0800000000000000
+      internalID: -2052926243115260812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: save progress button_20
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 130
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87fbaf3ab7d0393b0800000000000000
+      internalID: -5507043094660726920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: save progress button_21
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 120
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b200096ba1b433ae0800000000000000
+      internalID: -1570829266918047701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: save progress button_22
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 87
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca1b4733b7e8c0a0800000000000000
+      internalID: -6860979275386119476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: save progress button_23
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 97
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e399e56bbef748060800000000000000
+      internalID: 6954824374920583486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      save progress button_0: 3645334937658132379
+      save progress button_1: 5065634750223213023
+      save progress button_10: 156472565561577466
+      save progress button_11: 7957890960359054480
+      save progress button_12: -8471051067064286571
+      save progress button_13: 8104836727732292982
+      save progress button_14: 7429070706599421208
+      save progress button_15: -6661056813618573615
+      save progress button_16: 7277758323543702330
+      save progress button_17: 4304630034628050248
+      save progress button_18: -6665488461613314787
+      save progress button_19: -2052926243115260812
+      save progress button_2: -5390596680456401626
+      save progress button_20: -5507043094660726920
+      save progress button_21: -1570829266918047701
+      save progress button_22: -6860979275386119476
+      save progress button_23: 6954824374920583486
+      save progress button_3: 1874133235209014465
+      save progress button_4: -8988738458868550495
+      save progress button_5: -74641017170471754
+      save progress button_6: -1831295947132056820
+      save progress button_7: -2039669283854761933
+      save progress button_8: 7617720275839071815
+      save progress button_9: -4085489436682968483
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
