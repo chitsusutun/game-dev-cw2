@@ -34,8 +34,6 @@ public class AlleyOpening : MonoBehaviour
 
     void Awake()
     {
-        SetObjectiveText("");
-
         if (PlayerStats.alleyOpeningPlayed || GameTaskTracker.IsTaskCompleted("pickpocket_id"))
         {
             if (workerTransform != null)
@@ -54,12 +52,16 @@ public class AlleyOpening : MonoBehaviour
             return;
         }
 
+        // Only clear the objective when playing the opening cutscene for the first time
+        SetObjectiveText("");
+
         if (workerTransform != null)
         {
             workerTransform.gameObject.SetActive(false);
             if (workerPatrol != null) workerPatrol.enabled = false;
         }
     }
+
 
     IEnumerator Start()
     {
@@ -162,6 +164,7 @@ public class AlleyOpening : MonoBehaviour
 
     public void SetObjectiveText(string message)
     {
+        PlayerStats.currentObjective = message ?? "";
         TaskListManager.Instance?.SetObjectiveText(message);
     }
 }

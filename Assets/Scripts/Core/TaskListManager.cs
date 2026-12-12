@@ -40,6 +40,37 @@ public class TaskListManager : MonoBehaviour
     {
         model = Schedule.GetModel<GameModel>();
         RefreshTaskText();
+
+        // Automatically restore the active objective whenever a scene loads
+        ApplyObjectiveUI(PlayerStats.currentObjective);
+    }
+
+    public void SetObjectiveText(string message)
+    {
+        PlayerStats.currentObjective = message ?? "";
+        ApplyObjectiveUI(PlayerStats.currentObjective);
+    }
+
+    private void ApplyObjectiveUI(string message)
+    {
+        bool hasText = !string.IsNullOrEmpty(message);
+
+        if (objectiveContainer != null)
+            objectiveContainer.SetActive(hasText);
+
+        if (objectiveText == null) return;
+
+        objectiveText.gameObject.SetActive(hasText);
+        objectiveText.text = message;
+
+        if (objectiveContainer == null)
+        {
+            GameObject container = objectiveText.transform.parent != null && objectiveText.transform.parent.GetComponent<Canvas>() == null
+                ? objectiveText.transform.parent.gameObject
+                : objectiveText.gameObject;
+
+            container.SetActive(hasText);
+        }
     }
 
     void Update()
@@ -71,28 +102,6 @@ public class TaskListManager : MonoBehaviour
             OpenTaskMenu();
     }
 
-    public void SetObjectiveText(string message)
-    {
-        bool hasText = !string.IsNullOrEmpty(message);
-
-        if (objectiveContainer != null)
-            objectiveContainer.SetActive(hasText);
-
-        if (objectiveText == null) return;
-
-        objectiveText.gameObject.SetActive(hasText);
-        objectiveText.text = message;
-
-        if (objectiveContainer == null)
-        {
-            GameObject container = objectiveText.transform.parent != null && objectiveText.transform.parent.GetComponent<Canvas>() == null
-                ? objectiveText.transform.parent.gameObject
-                : objectiveText.gameObject;
-
-            container.SetActive(hasText);
-        }
-    }
-
     public void HideObjectiveText()
     {
         if (objectiveContainer != null)
@@ -104,14 +113,7 @@ public class TaskListManager : MonoBehaviour
 
     public void ShowObjectiveText()
     {
-        if (objectiveContainer != null)
-            objectiveContainer.SetActive(true);
-
-        if (objectiveText != null)
-        {
-            objectiveText.gameObject.SetActive(true);
-            RefreshTaskText();
-        }
+        ApplyObjectiveUI(PlayerStats.currentObjective);
     }
 
     public void OpenTaskMenu()

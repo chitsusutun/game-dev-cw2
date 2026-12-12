@@ -20,12 +20,11 @@ public class KitchenArrival : MonoBehaviour
 
     void Awake()
     {
-        SetObjectiveText("");
-
         if (PlayerStats.kitchenArrivalPlayed || GameTaskTracker.IsTaskCompleted("enter_kitchen"))
-        {
             return;
-        }
+
+        // Only clear the objective when playing the kitchen arrival cutscene for the first time
+        SetObjectiveText("");
     }
 
     IEnumerator Start()
@@ -95,6 +94,7 @@ public class KitchenArrival : MonoBehaviour
 
     public void SetObjectiveText(string message)
     {
+        PlayerStats.currentObjective = message ?? "";
         TaskListManager.Instance?.SetObjectiveText(message);
     }
 }

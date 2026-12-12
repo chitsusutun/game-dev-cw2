@@ -24,7 +24,6 @@ public class PickpocketTarget : MonoBehaviour
 
     void Start()
     {
-        hasKeyCard = false;
         failedAttempts = 0;
         patrol = GetComponent<WorkerPatrol>();
         model = Schedule.GetModel<GameModel>();

@@ -56,6 +56,7 @@ public static class PlayerStats
     private static bool hasPendingLoadPosition = false;
     private static Vector3 pendingLoadPosition;
     private static string pendingObjectiveText = "";
+    public static string currentObjective = "";
 
     public static void IncreasePride(int amount) => pride = Mathf.Clamp(pride + amount, 0, 100);
     public static void DecreasePride(int amount) => pride = Mathf.Clamp(pride - amount, 0, 100);
@@ -84,6 +85,7 @@ public static class PlayerStats
         hasPendingLoadState = false;
         hasPendingLoadPosition = false;
         pendingObjectiveText = "";
+        currentObjective = "";
     }
 
     // --- PLAYERPREFS SAVE & LOAD SYSTEM ---
@@ -119,7 +121,10 @@ public static class PlayerStats
 
         // Tasks & Current Objective Text
         PlayerPrefs.SetString("Save_TasksJson", GameTaskTracker.ExportTasksJson());
-        PlayerPrefs.SetString("Save_ObjectiveText", GetCurrentObjectiveFallback());
+        string objToSave = !string.IsNullOrEmpty(currentObjective)
+            ? currentObjective
+            : GetCurrentObjectiveFallback();
+        PlayerPrefs.SetString("Save_ObjectiveText", objToSave);
 
         // Current Scene & Player Coordinates
         string currentScene = SceneManager.GetActiveScene().name;
@@ -237,8 +242,11 @@ public static class PlayerStats
         // Import tasks silently (do NOT touch UI while still on the Home Screen!)
         GameTaskTracker.ImportTasksJson(PlayerPrefs.GetString("Save_TasksJson", ""), syncUI: false);
 
-        pendingObjectiveText = PlayerPrefs.GetString("Save_ObjectiveText", "");
-        hasPendingLoadState = true;
+        currentObjective = PlayerPrefs.GetString("Save_ObjectiveText", "");
+        if (string.IsNullOrEmpty(currentObjective))
+        {
+            currentObjective = GetCurrentObjectiveFallback();
+        }
 
         if (PlayerPrefs.GetInt("Save_HasPos", 0) == 1)
         {
@@ -283,10 +291,7 @@ public static class PlayerStats
         if (TaskListManager.Instance != null)
         {
             TaskListManager.Instance.SyncFromTracker(false);
-            if (!string.IsNullOrEmpty(pendingObjectiveText))
-            {
-                TaskListManager.Instance.SetObjectiveText(pendingObjectiveText);
-            }
+            TaskListManager.Instance.SetObjectiveText(currentObjective);
         }
     }
 

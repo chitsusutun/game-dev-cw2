@@ -21,17 +21,16 @@ public class BanquetEntry : MonoBehaviour
 
     void Awake()
     {
-        SetObjectiveText("");
-
         bool alreadyPlayed = PlayerStats.banquetEntryPlayed || GameTaskTracker.IsTaskCompleted("explore_kitchen");
 
         if (rivalStatusBarUI != null)
             rivalStatusBarUI.SetActive(alreadyPlayed);
 
         if (alreadyPlayed)
-        {
             return;
-        }
+
+        // Only clear the objective when playing the banquet entry cutscene for the first time
+        SetObjectiveText("");
     }
 
     IEnumerator Start()
@@ -175,6 +174,7 @@ public class BanquetEntry : MonoBehaviour
 
     public void SetObjectiveText(string message)
     {
+        PlayerStats.currentObjective = message ?? "";
         TaskListManager.Instance?.SetObjectiveText(message);
     }
 }
