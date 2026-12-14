@@ -30,6 +30,14 @@ public static class PlayerStats
         Finished
     }
 
+    public enum FoxQuestStage
+    {
+        TalkToFox,
+        TalkToWorker,
+        ReturnToFox,
+        Finished
+    }   
+
     public static int status = 0;
     public static int pride = 20;
     public static int rivalStatus = 0;
@@ -42,11 +50,14 @@ public static class PlayerStats
     public static bool alleyOpeningPlayed = false;
     public static bool kitchenArrivalPlayed = false;
     public static bool banquetEntryPlayed = false;
+    public static bool murderer = false;
 
     // Quest stages
     public static SwanQuestStage swanQuestStage = SwanQuestStage.TalkToCountess;
     public static LionQuestStage lionQuestStage = LionQuestStage.TalkToLion;
     public static BearQuestStage bearQuestStage = BearQuestStage.TalkToBear;
+    public static FoxQuestStage foxQuestStage = FoxQuestStage.TalkToFox;
+
 
     // Tracks which cabinet indices in the kitchen have already been searched
     public static HashSet<int> searchedCabinetIndices = new HashSet<int>();
@@ -76,10 +87,12 @@ public static class PlayerStats
         alleyOpeningPlayed = false;
         kitchenArrivalPlayed = false;
         banquetEntryPlayed = false;
+        murderer = false;
 
         swanQuestStage = SwanQuestStage.TalkToCountess;
         lionQuestStage = LionQuestStage.TalkToLion;
         bearQuestStage = BearQuestStage.TalkToBear;
+        foxQuestStage = FoxQuestStage.TalkToFox;
 
         searchedCabinetIndices.Clear();
         hasPendingLoadState = false;
@@ -110,11 +123,13 @@ public static class PlayerStats
         PlayerPrefs.SetInt("Save_AlleyPlayed", alleyOpeningPlayed ? 1 : 0);
         PlayerPrefs.SetInt("Save_KitchenPlayed", kitchenArrivalPlayed ? 1 : 0);
         PlayerPrefs.SetInt("Save_BanquetPlayed", banquetEntryPlayed ? 1 : 0);
+        PlayerPrefs.SetInt("Save_Murderer", murderer ? 1 : 0);
 
         // Quest Stages
         PlayerPrefs.SetInt("Save_SwanStage", (int)swanQuestStage);
         PlayerPrefs.SetInt("Save_LionStage", (int)lionQuestStage);
         PlayerPrefs.SetInt("Save_BearStage", (int)bearQuestStage);
+        PlayerPrefs.SetInt("Save_FoxStage", (int)foxQuestStage);
 
         // Searched Kitchen Cabinets
         PlayerPrefs.SetString("Save_SearchedCabinets", string.Join(",", searchedCabinetIndices));
@@ -221,11 +236,13 @@ public static class PlayerStats
         alleyOpeningPlayed = PlayerPrefs.GetInt("Save_AlleyPlayed", 0) == 1;
         kitchenArrivalPlayed = PlayerPrefs.GetInt("Save_KitchenPlayed", 0) == 1;
         banquetEntryPlayed = PlayerPrefs.GetInt("Save_BanquetPlayed", 0) == 1;
+        murderer = PlayerPrefs.GetInt("Save_Murderer", 0) == 1;
 
         // Quest Stages
         swanQuestStage = (SwanQuestStage)PlayerPrefs.GetInt("Save_SwanStage", 0);
         lionQuestStage = (LionQuestStage)PlayerPrefs.GetInt("Save_LionStage", 0);
         bearQuestStage = (BearQuestStage)PlayerPrefs.GetInt("Save_BearStage", 0);
+        foxQuestStage = (FoxQuestStage)PlayerPrefs.GetInt("Save_FoxStage", 0);
 
         // Searched Kitchen Cabinets
         searchedCabinetIndices.Clear();
