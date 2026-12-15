@@ -20,5 +20,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Banquet Hall.unity
     guid: dc3d96e5d35c44c4f99cc471516b8065
+  - enabled: 1
+    path: Assets/VIP Room.unity
+    guid: 017ad323e19b04ce2821715121bbd30b
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: bc2a94c3995b88843ba40908257bdec4, type: 3}

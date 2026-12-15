@@ -2381,7 +2381,7 @@ MonoBehaviour:
   doorSpeakerName: Door
   nextSceneName: Alley
   sameSceneDestination: {fileID: 0}
-  regularPromptMessage: Do you want to go through this door?
+  regularPromptMessage: Do you want to enter the Alley?
   yesButtonText: Yes
   noButtonText: No
   requiredTaskId: 
@@ -3369,7 +3369,7 @@ MonoBehaviour:
   doorSpeakerName: Door
   nextSceneName: Banquet Hall
   sameSceneDestination: {fileID: 0}
-  regularPromptMessage: Do you want to go through this door?
+  regularPromptMessage: Do you want to enter the Banquet Hall?
   yesButtonText: Yes
   noButtonText: No
   requiredTaskId: 
@@ -8924,10 +8924,10 @@ MonoBehaviour:
   statusBarsContainer: {fileID: 0}
   conTrack: {fileID: 1618758235}
   conFill: {fileID: 1025612057}
-  conValueText: {fileID: 0}
+  conValueText: {fileID: 601333451}
   rivalTrack: {fileID: 1618758235}
   rivalFill: {fileID: 771380046}
-  rivalValueText: {fileID: 0}
+  rivalValueText: {fileID: 1356129563}
 --- !u!114 &1835438605
 MonoBehaviour:
   m_ObjectHideFlags: 0

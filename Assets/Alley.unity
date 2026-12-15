@@ -1382,7 +1382,7 @@ MonoBehaviour:
   doorSpeakerName: Door
   nextSceneName: Kitchen
   sameSceneDestination: {fileID: 0}
-  regularPromptMessage: Do you want to go through this door?
+  regularPromptMessage: Do you want to enter the Kitchen?
   yesButtonText: Yes
   noButtonText: No
   requiredTaskId: pickpocket_id
@@ -1892,10 +1892,10 @@ MonoBehaviour:
   statusBarsContainer: {fileID: 0}
   conTrack: {fileID: 936537625}
   conFill: {fileID: 615461990}
-  conValueText: {fileID: 0}
+  conValueText: {fileID: 1401189775}
   rivalTrack: {fileID: 936537625}
   rivalFill: {fileID: 1295107580}
-  rivalValueText: {fileID: 0}
+  rivalValueText: {fileID: 1001365640}
 --- !u!114 &615139967
 MonoBehaviour:
   m_ObjectHideFlags: 0
