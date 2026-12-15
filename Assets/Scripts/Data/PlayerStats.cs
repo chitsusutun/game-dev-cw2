@@ -186,18 +186,19 @@ public static class PlayerStats
             if (lionQuestStage == LionQuestStage.FoundWine) return "Return the wine bottle to Lord Lion.";
         }
 
-        if (!GameTaskTracker.IsTaskCompleted("task4"))
+        if (!GameTaskTracker.IsTaskCompleted("task3") && GameTaskTracker.IsTaskCompleted("task2"))
         {
-            foreach (var t in GameTaskTracker.GetAllTasks())
-            {
-                if (t.taskId == "task4" && !t.isCompleted)
-                {
-                    if (bearQuestStage == BearQuestStage.TalkToBear) return "Speak to Baroness Bear.";
-                    if (bearQuestStage == BearQuestStage.CollectMoneyInAlley) return "Go to the alley and look for the money.";
-                    if (bearQuestStage == BearQuestStage.ReturnToBear) return "Talk to Baroness Bear.";
-                }
-            }
+            if (bearQuestStage == BearQuestStage.TalkToBear) return "Speak to Baroness Bear.";
+            if (bearQuestStage == BearQuestStage.CollectMoneyInAlley) return "Go to the alley and look for the money.";
+            if (bearQuestStage == BearQuestStage.ReturnToBear) return "Return to Baroness Bear.";
         }
+        if (!GameTaskTracker.IsTaskCompleted("task4") && GameTaskTracker.IsTaskCompleted("task3"))
+        {
+            if (foxQuestStage == FoxQuestStage.TalkToFox) return "Speak to Viscount Fox.";
+            if (foxQuestStage == FoxQuestStage.TalkToWorker) return "Go to the alley and speak to the worker.";
+            if (foxQuestStage == FoxQuestStage.ReturnToFox) return "Return to the banquet hall and speak to Viscount Fox.";
+        }
+        
 
         // Fallback: return the description of the latest incomplete task
         string latestActive = "";
@@ -279,11 +280,14 @@ public static class PlayerStats
             hasPendingLoadPosition = false;
         }
 
+        hasPendingLoadState = true;
+
         SceneManager.sceneLoaded -= OnSavedSceneLoaded;
         SceneManager.sceneLoaded += OnSavedSceneLoaded;
 
         string savedScene = PlayerPrefs.GetString("Save_SceneName", "Alley");
         SceneManager.LoadScene(savedScene);
+
     }
 
     private static void OnSavedSceneLoaded(Scene scene, LoadSceneMode mode)

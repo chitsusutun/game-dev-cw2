@@ -2,6 +2,7 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 using TMPro;
 using RPGM.Core;
 using RPGM.Gameplay;
@@ -14,6 +15,10 @@ public class TaskListManager : MonoBehaviour
     [Header("Task List Canvas Menu")]
     public GameObject taskListPanel;
     public TextMeshProUGUI taskListBodyText;
+
+    [Header("Navigation")]
+    [SerializeField] private Button returnHomeButton;
+    [SerializeField] private string homeSceneName = "Home Screen";
 
     [Header("Update Notification Popup")]
     public GameObject updatePopupPanel;
@@ -41,8 +46,27 @@ public class TaskListManager : MonoBehaviour
         model = Schedule.GetModel<GameModel>();
         RefreshTaskText();
 
+        if (returnHomeButton != null)
+            returnHomeButton.onClick.AddListener(ReturnHome);
+
         // Automatically restore the active objective whenever a scene loads
         ApplyObjectiveUI(PlayerStats.currentObjective);
+    }
+
+    public void ReturnHome()
+    {
+        // Unfreeze time so the home scene doesn't load paused
+        Time.timeScale = 1f;
+        isMenuOpen = false;
+
+        if (!string.IsNullOrEmpty(homeSceneName))
+        {
+            SceneManager.LoadScene(homeSceneName);
+        }
+        else
+        {
+            Debug.LogWarning("Home scene name is not set on TaskListManager.");
+        }
     }
 
     public void SetObjectiveText(string message)
@@ -200,6 +224,9 @@ public class TaskListManager : MonoBehaviour
 
     private void OnDestroy()
     {
+        if (returnHomeButton != null)
+            returnHomeButton.onClick.RemoveListener(ReturnHome);
+
         if (Instance == this)
             Instance = null;
     }

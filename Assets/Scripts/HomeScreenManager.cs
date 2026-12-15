@@ -34,12 +34,12 @@ public class HomeScreenManager : MonoBehaviour
             return;
         }
 
-        // Clean up any leftover runtime trackers before loading the saved state
+        // Destroy immediately so the old tracker isn't destroyed AFTER LoadGame() imports tasks
         if (GameTaskTracker.Instance != null)
-            Destroy(GameTaskTracker.Instance.gameObject);
+            DestroyImmediate(GameTaskTracker.Instance.gameObject);
 
         if (RivalBackgroundTracker.Instance != null)
-            Destroy(RivalBackgroundTracker.Instance.gameObject);
+            DestroyImmediate(RivalBackgroundTracker.Instance.gameObject);
 
         PlayerStats.LoadGame();
     }
@@ -52,10 +52,10 @@ public class HomeScreenManager : MonoBehaviour
         PlayerStats.ResetStats();
 
         if (GameTaskTracker.Instance != null)
-            Destroy(GameTaskTracker.Instance.gameObject);
+            DestroyImmediate(GameTaskTracker.Instance.gameObject);
 
         if (RivalBackgroundTracker.Instance != null)
-            Destroy(RivalBackgroundTracker.Instance.gameObject);
+            DestroyImmediate(RivalBackgroundTracker.Instance.gameObject);
     }
 
     public void ExitGame()
