@@ -1,29 +1,39 @@
-﻿using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
-
+﻿using UnityEngine;
 
 namespace RPGM.Gameplay
 {
-    /// <summary>
-    /// A simple camera follower class. It saves the offset from the
-    ///  focus position when started, and preserves that offset when following the focus.
-    /// </summary>
     public class CameraController : MonoBehaviour
     {
         public Transform focus;
         public float smoothTime = 2;
+        public Vector2 screenOffset = Vector2.zero;
 
-        Vector3 offset;
+        float cameraZ;
 
         void Awake()
         {
-            offset = focus.position - transform.position;
+            cameraZ = transform.position.z;
+            if (focus != null)
+            {
+                transform.position = new Vector3(
+                    focus.position.x + screenOffset.x,
+                    focus.position.y + screenOffset.y,
+                    cameraZ
+                );
+            }
         }
 
-        void Update()
+        void LateUpdate()
         {
-            transform.position = Vector3.Lerp(transform.position, focus.position - offset, Time.deltaTime * smoothTime);
+            if (focus == null) return;
+
+            Vector3 target = new Vector3(
+                focus.position.x + screenOffset.x,
+                focus.position.y + screenOffset.y,
+                cameraZ
+            );
+
+            transform.position = Vector3.Lerp(transform.position, target, Time.deltaTime * smoothTime);
         }
     }
 }
