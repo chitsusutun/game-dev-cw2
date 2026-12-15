@@ -8,6 +8,7 @@ public class PickpocketTarget : MonoBehaviour
 {
     public float holdDuration = 1.5f;
     public int maxAttempts = 3;
+    public string pickpocketTaskId = "pickpocket_id";
 
     [Header("Prompt")]
     public string promptLabel = "Hold E";
@@ -16,25 +17,43 @@ public class PickpocketTarget : MonoBehaviour
     public static bool hasKeyCard = false;
 
     WorkerPatrol patrol;
+    InteractableNPC interactableNPC;
     GameModel model;
     bool playerInRange;
     float holdTimer;
     int failedAttempts;
     bool wasCaughtThisHold;
 
+    void Awake()
+    {
+        hasKeyCard = false;
+    }
+
     void Start()
     {
         failedAttempts = 0;
         patrol = GetComponent<WorkerPatrol>();
+        interactableNPC = GetComponent<InteractableNPC>();
         model = Schedule.GetModel<GameModel>();
         GetComponent<CircleCollider2D>().isTrigger = true;
+    }
+
+    bool IsPickpocketTaskActive()
+    {
+        foreach (var task in GameTaskTracker.GetAllTasks())
+        {
+            if (task.taskId == pickpocketTaskId)
+                return !task.isCompleted;
+        }
+        return false;
     }
 
     void OnTriggerEnter2D(Collider2D other)
     {
         if (model == null) model = Schedule.GetModel<GameModel>();
 
-        if (model != null && other.GetComponentInParent<CharacterController2D>() == model.player)
+        var controller = other.GetComponentInParent<CharacterController2D>();
+        if (controller != null && (model == null || model.player == null || controller == model.player))
         {
             playerInRange = true;
             if (!hasKeyCard)
@@ -44,7 +63,8 @@ public class PickpocketTarget : MonoBehaviour
 
     void OnTriggerExit2D(Collider2D other)
     {
-        if (model != null && other.GetComponentInParent<CharacterController2D>() == model.player)
+        var controller = other.GetComponentInParent<CharacterController2D>();
+        if (controller != null && (model == null || model.player == null || controller == model.player))
         {
             playerInRange = false;
             holdTimer = 0f;
@@ -55,6 +75,10 @@ public class PickpocketTarget : MonoBehaviour
 
     void Update()
     {
+        // Keep the worker's InteractableNPC enabled while the pickpocket task is active
+        if (interactableNPC != null && IsPickpocketTaskActive())
+            interactableNPC.canInteract = !hasKeyCard;
+
         if (hasKeyCard || !playerInRange || Keyboard.current == null)
         {
             InteractionPromptUI.Instance?.Hide(transform);
@@ -63,11 +87,9 @@ public class PickpocketTarget : MonoBehaviour
 
         if (Keyboard.current.eKey.isPressed)
         {
-            // Ignore further checks until the player lets go of [E] after getting caught
             if (wasCaughtThisHold)
                 return;
 
-            // Worker caught the player holding [E]
             if (patrol != null && patrol.isLookingAtPlayer)
             {
                 wasCaughtThisHold = true;
@@ -93,7 +115,6 @@ public class PickpocketTarget : MonoBehaviour
                 return;
             }
 
-            // Keep the 'E' prompt visible above the worker while actively pickpocketing
             InteractionPromptUI.Instance?.Show(transform, promptLabel, promptOffset);
 
             holdTimer += Time.deltaTime;
@@ -103,16 +124,18 @@ public class PickpocketTarget : MonoBehaviour
             if (holdTimer >= holdDuration)
             {
                 hasKeyCard = true;
+                if (interactableNPC != null)
+                    interactableNPC.canInteract = false;
+
                 InteractionPromptUI.Instance?.Hide(transform);
                 TaskListManager.Instance?.SetObjectiveText("Got the Worker's ID! Walk up to the illuminated kitchen backdoor to enter.");
 
                 GameTaskTracker.StartTask("enter_kitchen", "Use the Worker's ID key card to enter the illuminated kitchen backdoor.");
-                GameTaskTracker.CompleteTask("pickpocket_id");
+                GameTaskTracker.CompleteTask(pickpocketTaskId);
             }
         }
         else
         {
-            // Player released [E], allowing a fresh attempt
             wasCaughtThisHold = false;
             InteractionPromptUI.Instance?.Show(transform, promptLabel, promptOffset);
 

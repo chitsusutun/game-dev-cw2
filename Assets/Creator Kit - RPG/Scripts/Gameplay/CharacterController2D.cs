@@ -7,9 +7,7 @@ using UnityEngine.U2D;
 
 namespace RPGM.Gameplay
 {
-    /// <summary>
     /// A simple controller for animating a 4 directional sprite using Physics.
-    /// </summary>
     public class CharacterController2D : MonoBehaviour
     {
         public float speed = 1;

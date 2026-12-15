@@ -5,9 +5,7 @@ using UnityEngine.InputSystem;
 
 namespace RPGM.UI
 {
-    /// <summary>
     /// Sends user input to the correct control systems.
-    /// </summary>
     public class InputController : MonoBehaviour
     {
         public float stepSize = 0.1f;
@@ -51,16 +49,17 @@ namespace RPGM.UI
 
         void CharacterControl()
         {
-            if (Keyboard.current.upArrowKey.isPressed)
+            if (Keyboard.current.upArrowKey.isPressed || Keyboard.current[Key.W].isPressed)
                 model.player.nextMoveCommand = Vector3.up * stepSize;
-            else if (Keyboard.current.downArrowKey.isPressed)
+            else if (Keyboard.current.downArrowKey.isPressed || Keyboard.current[Key.S].isPressed)
                 model.player.nextMoveCommand = Vector3.down * stepSize;
-            else if (Keyboard.current.leftArrowKey.isPressed)
+            else if (Keyboard.current.leftArrowKey.isPressed || Keyboard.current[Key.A].isPressed)
                 model.player.nextMoveCommand = Vector3.left * stepSize;
-            else if (Keyboard.current.rightArrowKey.isPressed)
+            else if (Keyboard.current.rightArrowKey.isPressed || Keyboard.current[Key.D].isPressed)
                 model.player.nextMoveCommand = Vector3.right * stepSize;
             else
                 model.player.nextMoveCommand = Vector3.zero;
         }
+
     }
 }
