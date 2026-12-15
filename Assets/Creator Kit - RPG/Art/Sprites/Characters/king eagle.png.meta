@@ -1,0 +1,860 @@
+fileFormatVersion: 2
+guid: a2ff01ef00b2f42cd92295317578bf32
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2497180430711448603
+    second: king eagle_0
+  - first:
+      213: -5707207079892908665
+    second: king eagle_1
+  - first:
+      213: -1628420836785845296
+    second: king eagle_2
+  - first:
+      213: -6948956931183781178
+    second: king eagle_3
+  - first:
+      213: -2182495049999308949
+    second: king eagle_4
+  - first:
+      213: 7458014056214177194
+    second: king eagle_5
+  - first:
+      213: 4118642036745156043
+    second: king eagle_6
+  - first:
+      213: -2080812760517039190
+    second: king eagle_7
+  - first:
+      213: 5440827261635020003
+    second: king eagle_8
+  - first:
+      213: -744375116293322649
+    second: king eagle_9
+  - first:
+      213: 179555161376761385
+    second: king eagle_10
+  - first:
+      213: 5819210493218238583
+    second: king eagle_11
+  - first:
+      213: 7378984792522931778
+    second: king eagle_12
+  - first:
+      213: -1050568387158657120
+    second: king eagle_13
+  - first:
+      213: -6480349309391985675
+    second: king eagle_14
+  - first:
+      213: -6389764459857774227
+    second: king eagle_15
+  - first:
+      213: -7709327800227264925
+    second: king eagle_16
+  - first:
+      213: -3113792773804259701
+    second: king eagle_17
+  - first:
+      213: 3061934654986618441
+    second: king eagle_18
+  - first:
+      213: -5665363125196151374
+    second: king eagle_19
+  - first:
+      213: -943410023189209993
+    second: king eagle_20
+  - first:
+      213: 7869759031700521044
+    second: king eagle_21
+  - first:
+      213: 4305524783750854324
+    second: king eagle_22
+  - first:
+      213: 5821134884745028064
+    second: king eagle_23
+  - first:
+      213: -4799827305903808606
+    second: king eagle_24
+  - first:
+      213: 6953257930498026244
+    second: king eagle_25
+  - first:
+      213: -3140641998548310784
+    second: king eagle_26
+  - first:
+      213: -6828907017779915397
+    second: king eagle_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: king eagle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1184
+        height: 1312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b14ec900f54c7a220800000000000000
+      internalID: 2497180430711448603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king eagle_1
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 921
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 785836f166debc0b0800000000000000
+      internalID: -5707207079892908665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king eagle_2
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 840
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db098e60efa669e0800000000000000
+      internalID: -1628420836785845296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king eagle_3
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 823
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca5d4dfc78509f90800000000000000
+      internalID: -6948956931183781178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king eagle_4
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 823
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b672ebcb05836b1e0800000000000000
+      internalID: -2182495049999308949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king eagle_5
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 817
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa524861540308760800000000000000
+      internalID: 7458014056214177194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king eagle_6
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 803
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5bf256c1b582930800000000000000
+      internalID: 4118642036745156043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king eagle_7
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 785
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aab2845a1d77f13e0800000000000000
+      internalID: -2080812760517039190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king eagle_8
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 687
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e444065193b18b40800000000000000
+      internalID: 5440827261635020003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king eagle_9
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 695
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76842bd86c27ba5f0800000000000000
+      internalID: -744375116293322649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king eagle_10
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 692
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 926237bc778ed7200800000000000000
+      internalID: 179555161376761385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king eagle_11
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 679
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 770bf71bc1df1c050800000000000000
+      internalID: 5819210493218238583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king eagle_12
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 513
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24eb651c29b676660800000000000000
+      internalID: 7378984792522931778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king eagle_13
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 502
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a737273e91ab61f0800000000000000
+      internalID: -1050568387158657120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king eagle_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 475
+        width: 5
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f32e3133ac2116a0800000000000000
+      internalID: -6480349309391985675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king eagle_15
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 415
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d69f2c3041ff257a0800000000000000
+      internalID: -6389764459857774227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king eagle_16
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 422
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36609622637f20590800000000000000
+      internalID: -7709327800227264925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king eagle_17
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 421
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b86083548f599c4d0800000000000000
+      internalID: -3113792773804259701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king eagle_18
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 417
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9468feb885d2e7a20800000000000000
+      internalID: 3061934654986618441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king eagle_19
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 393
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b5261701469061b0800000000000000
+      internalID: -5665363125196151374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king eagle_20
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 383
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c9342159558e2f0800000000000000
+      internalID: -943410023189209993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king eagle_21
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 389
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4508e60c420073d60800000000000000
+      internalID: 7869759031700521044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king eagle_22
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 295
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b63c1baafb40cb30800000000000000
+      internalID: 4305524783750854324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king eagle_23
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 277
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e1acd20653d8c050800000000000000
+      internalID: 5821134884745028064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king eagle_24
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 247
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af1260fe76936db0800000000000000
+      internalID: -4799827305903808606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king eagle_25
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 189
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ba0037f3fee7060800000000000000
+      internalID: 6953257930498026244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king eagle_26
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 191
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005eaddfdb23a64d0800000000000000
+      internalID: -3140641998548310784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king eagle_27
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 159
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b755e099f39da31a0800000000000000
+      internalID: -6828907017779915397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      king eagle_0: 2497180430711448603
+      king eagle_1: -5707207079892908665
+      king eagle_10: 179555161376761385
+      king eagle_11: 5819210493218238583
+      king eagle_12: 7378984792522931778
+      king eagle_13: -1050568387158657120
+      king eagle_14: -6480349309391985675
+      king eagle_15: -6389764459857774227
+      king eagle_16: -7709327800227264925
+      king eagle_17: -3113792773804259701
+      king eagle_18: 3061934654986618441
+      king eagle_19: -5665363125196151374
+      king eagle_2: -1628420836785845296
+      king eagle_20: -943410023189209993
+      king eagle_21: 7869759031700521044
+      king eagle_22: 4305524783750854324
+      king eagle_23: 5821134884745028064
+      king eagle_24: -4799827305903808606
+      king eagle_25: 6953257930498026244
+      king eagle_26: -3140641998548310784
+      king eagle_27: -6828907017779915397
+      king eagle_3: -6948956931183781178
+      king eagle_4: -2182495049999308949
+      king eagle_5: 7458014056214177194
+      king eagle_6: 4118642036745156043
+      king eagle_7: -2080812760517039190
+      king eagle_8: 5440827261635020003
+      king eagle_9: -744375116293322649
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

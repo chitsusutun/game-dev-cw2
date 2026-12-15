@@ -26,6 +26,7 @@ public class RoomExitPrompt : MonoBehaviour
     [Header("Task Completed Upon Entering (Optional)")]
     [Tooltip("Task ID to mark complete when the player chooses Yes (e.g. 'enter_kitchen').")]
     public string completeTaskIdOnEnter = "";
+    public bool requireStatus100 = false;
 
     GameModel model;
     bool isPromptOpen;
@@ -46,7 +47,15 @@ public class RoomExitPrompt : MonoBehaviour
             isPromptOpen = true;
 
             // Check if a task is required and whether it has been completed yet
-            bool isUnlocked = string.IsNullOrEmpty(requiredTaskId) || GameTaskTracker.IsTaskCompleted(requiredTaskId);
+            bool taskUnlocked =
+                string.IsNullOrEmpty(requiredTaskId) ||
+                GameTaskTracker.IsTaskCompleted(requiredTaskId);
+
+            bool statusUnlocked =
+                !requireStatus100 ||
+                PlayerStats.status >= 100;
+
+            bool isUnlocked = taskUnlocked && statusUnlocked;
 
             if (!isUnlocked)
             {

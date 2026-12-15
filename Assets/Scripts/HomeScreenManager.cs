@@ -57,4 +57,36 @@ public class HomeScreenManager : MonoBehaviour
         if (RivalBackgroundTracker.Instance != null)
             Destroy(RivalBackgroundTracker.Instance.gameObject);
     }
+
+    public void ExitGame()
+    {
+        Debug.Log("Exiting game...");
+
+    #if UNITY_EDITOR
+        UnityEditor.EditorApplication.isPlaying = false;
+    #else
+        Application.Quit();
+    #endif
+    }
+
+    public GameObject creditsPopup;
+
+    public void OpenCredits()
+    {
+        creditsPopup.SetActive(true);
+    }
+
+    public void CloseCredits()
+    {
+        creditsPopup.SetActive(false);
+    }
+    void Update()
+{
+    if (creditsPopup != null &&
+        creditsPopup.activeSelf &&
+        Input.GetKeyDown(KeyCode.Escape))
+    {
+        CloseCredits();
+    }
+}
 }
