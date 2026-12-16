@@ -876,6 +876,9 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 8171158353334016015, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
       insertIndex: 3
+      addedObject: {fileID: 1022050885}
+    - targetCorrespondingSourceObject: {fileID: 8171158353334016015, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
+      insertIndex: 4
       addedObject: {fileID: 1022050884}
     - targetCorrespondingSourceObject: {fileID: 8171158353334016015, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
       insertIndex: -1
@@ -1570,6 +1573,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8171158353334016015, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
       insertIndex: 2
       addedObject: {fileID: 221660231}
+    - targetCorrespondingSourceObject: {fileID: 8171158353334016015, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
+      insertIndex: 3
+      addedObject: {fileID: 221660232}
   m_SourcePrefab: {fileID: 100100000, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
 --- !u!1 &221660228 stripped
 GameObject:
@@ -1595,6 +1601,26 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &221660232
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 221660228}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e985b4c450004f3697d2034846a21db, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPCAnimation
+  breatheStretchY: 0.04
+  breatheSpeed: 2.5
+  enableIdleFlip: 1
+  minFlipInterval: 2.5
+  maxFlipInterval: 6
+  pixelsPerUnit: 100
+  walkHopPixels: 2
+  walkHopSpeed: 14
 --- !u!1 &230847566
 GameObject:
   m_ObjectHideFlags: 0
@@ -2802,6 +2828,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8171158353334016015, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
       insertIndex: 2
       addedObject: {fileID: 375241200}
+    - targetCorrespondingSourceObject: {fileID: 8171158353334016015, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
+      insertIndex: 3
+      addedObject: {fileID: 375241201}
   m_SourcePrefab: {fileID: 100100000, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
 --- !u!1 &375241197 stripped
 GameObject:
@@ -2827,6 +2856,26 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &375241201
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 375241197}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e985b4c450004f3697d2034846a21db, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPCAnimation
+  breatheStretchY: 0.04
+  breatheSpeed: 2.5
+  enableIdleFlip: 1
+  minFlipInterval: 2.5
+  maxFlipInterval: 6
+  pixelsPerUnit: 100
+  walkHopPixels: 2
+  walkHopSpeed: 14
 --- !u!1 &405959062
 GameObject:
   m_ObjectHideFlags: 0
@@ -6812,6 +6861,9 @@ PrefabInstance:
       insertIndex: 2
       addedObject: {fileID: 918675801}
     - targetCorrespondingSourceObject: {fileID: 8171158353334016015, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
+      insertIndex: 3
+      addedObject: {fileID: 918675803}
+    - targetCorrespondingSourceObject: {fileID: 8171158353334016015, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 918675802}
   m_SourcePrefab: {fileID: 100100000, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
@@ -6865,6 +6917,26 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   actionAnimationWait: 0.8
+--- !u!114 &918675803
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 918675798}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e985b4c450004f3697d2034846a21db, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPCAnimation
+  breatheStretchY: 0.04
+  breatheSpeed: 2.5
+  enableIdleFlip: 1
+  minFlipInterval: 2.5
+  maxFlipInterval: 6
+  pixelsPerUnit: 100
+  walkHopPixels: 2
+  walkHopSpeed: 14
 --- !u!1 &926035941
 GameObject:
   m_ObjectHideFlags: 0
@@ -10879,6 +10951,26 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1022050885
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1022050869}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e985b4c450004f3697d2034846a21db, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPCAnimation
+  breatheStretchY: 0.04
+  breatheSpeed: 2.5
+  enableIdleFlip: 1
+  minFlipInterval: 2.5
+  maxFlipInterval: 6
+  pixelsPerUnit: 100
+  walkHopPixels: 2
+  walkHopSpeed: 14
 --- !u!1 &1030302055
 GameObject:
   m_ObjectHideFlags: 0
@@ -11575,9 +11667,12 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 8171158353334016015, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
       insertIndex: 2
+      addedObject: {fileID: 1050932339}
+    - targetCorrespondingSourceObject: {fileID: 8171158353334016015, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
+      insertIndex: 3
       addedObject: {fileID: 1050932337}
     - targetCorrespondingSourceObject: {fileID: 8171158353334016015, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
-      insertIndex: 6
+      insertIndex: 7
       addedObject: {fileID: 1050932338}
   m_SourcePrefab: {fileID: 100100000, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
 --- !u!1 &1050932334 stripped
@@ -11625,6 +11720,26 @@ MonoBehaviour:
   baronessBearNPC: {fileID: 1050932337}
   currentTaskId: task3
   nextTaskId: task4
+--- !u!114 &1050932339
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1050932334}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e985b4c450004f3697d2034846a21db, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPCAnimation
+  breatheStretchY: 0.04
+  breatheSpeed: 3
+  enableIdleFlip: 1
+  minFlipInterval: 2.5
+  maxFlipInterval: 6
+  pixelsPerUnit: 100
+  walkHopPixels: 2
+  walkHopSpeed: 14
 --- !u!1 &1051539846
 GameObject:
   m_ObjectHideFlags: 0
@@ -12258,7 +12373,10 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 8171158353334016015, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
-      insertIndex: 3
+      insertIndex: 2
+      addedObject: {fileID: 1115168622}
+    - targetCorrespondingSourceObject: {fileID: 8171158353334016015, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
+      insertIndex: 4
       addedObject: {fileID: 1115168621}
   m_SourcePrefab: {fileID: 100100000, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
 --- !u!1 &1112876736
@@ -12418,6 +12536,26 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &1115168622
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 808783431}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e985b4c450004f3697d2034846a21db, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPCAnimation
+  breatheStretchY: 0.04
+  breatheSpeed: 2.5
+  enableIdleFlip: 1
+  minFlipInterval: 2.5
+  maxFlipInterval: 6
+  pixelsPerUnit: 100
+  walkHopPixels: 2
+  walkHopSpeed: 14
 --- !u!1 &1128887373
 GameObject:
   m_ObjectHideFlags: 0
@@ -13000,6 +13138,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8171158353334016015, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
       insertIndex: 2
       addedObject: {fileID: 1206390217}
+    - targetCorrespondingSourceObject: {fileID: 8171158353334016015, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
+      insertIndex: 3
+      addedObject: {fileID: 1206390218}
   m_SourcePrefab: {fileID: 100100000, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
 --- !u!1 &1206390214 stripped
 GameObject:
@@ -13025,6 +13166,26 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1206390218
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1206390214}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e985b4c450004f3697d2034846a21db, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPCAnimation
+  breatheStretchY: 0.04
+  breatheSpeed: 2.5
+  enableIdleFlip: 1
+  minFlipInterval: 2.5
+  maxFlipInterval: 6
+  pixelsPerUnit: 100
+  walkHopPixels: 2
+  walkHopSpeed: 14
 --- !u!1001 &1212449151
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -13181,6 +13342,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8171158353334016015, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
       insertIndex: 2
       addedObject: {fileID: 1212449155}
+    - targetCorrespondingSourceObject: {fileID: 8171158353334016015, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
+      insertIndex: 3
+      addedObject: {fileID: 1212449156}
   m_SourcePrefab: {fileID: 100100000, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
 --- !u!1 &1212449152 stripped
 GameObject:
@@ -13206,6 +13370,26 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1212449156
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1212449152}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e985b4c450004f3697d2034846a21db, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPCAnimation
+  breatheStretchY: 0.04
+  breatheSpeed: 2.5
+  enableIdleFlip: 1
+  minFlipInterval: 2.5
+  maxFlipInterval: 6
+  pixelsPerUnit: 100
+  walkHopPixels: 2
+  walkHopSpeed: 14
 --- !u!1001 &1227615330
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -13362,6 +13546,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8171158353334016015, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
       insertIndex: 2
       addedObject: {fileID: 1227615334}
+    - targetCorrespondingSourceObject: {fileID: 8171158353334016015, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
+      insertIndex: 3
+      addedObject: {fileID: 1227615335}
   m_SourcePrefab: {fileID: 100100000, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
 --- !u!1 &1227615331 stripped
 GameObject:
@@ -13387,6 +13574,26 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1227615335
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1227615331}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e985b4c450004f3697d2034846a21db, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPCAnimation
+  breatheStretchY: 0.04
+  breatheSpeed: 2.5
+  enableIdleFlip: 1
+  minFlipInterval: 2.5
+  maxFlipInterval: 6
+  pixelsPerUnit: 100
+  walkHopPixels: 2
+  walkHopSpeed: 14
 --- !u!1 &1241447232
 GameObject:
   m_ObjectHideFlags: 0
@@ -15012,6 +15219,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8171158353334016015, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
       insertIndex: 2
       addedObject: {fileID: 1512871312}
+    - targetCorrespondingSourceObject: {fileID: 8171158353334016015, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
+      insertIndex: 3
+      addedObject: {fileID: 1512871313}
   m_SourcePrefab: {fileID: 100100000, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
 --- !u!1 &1512871309 stripped
 GameObject:
@@ -15037,6 +15247,26 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1512871313
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1512871309}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e985b4c450004f3697d2034846a21db, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPCAnimation
+  breatheStretchY: 0.04
+  breatheSpeed: 2.5
+  enableIdleFlip: 1
+  minFlipInterval: 2.5
+  maxFlipInterval: 6
+  pixelsPerUnit: 100
+  walkHopPixels: 2
+  walkHopSpeed: 14
 --- !u!1 &1540560738
 GameObject:
   m_ObjectHideFlags: 0
@@ -16967,6 +17197,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8171158353334016015, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
       insertIndex: 2
       addedObject: {fileID: 1897473290}
+    - targetCorrespondingSourceObject: {fileID: 8171158353334016015, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
+      insertIndex: 3
+      addedObject: {fileID: 1897473291}
   m_SourcePrefab: {fileID: 100100000, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
 --- !u!1 &1897473287 stripped
 GameObject:
@@ -16992,6 +17225,26 @@ MonoBehaviour:
   onInteract:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1897473291
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1897473287}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e985b4c450004f3697d2034846a21db, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPCAnimation
+  breatheStretchY: 0.04
+  breatheSpeed: 2.5
+  enableIdleFlip: 1
+  minFlipInterval: 2.5
+  maxFlipInterval: 6
+  pixelsPerUnit: 100
+  walkHopPixels: 2
+  walkHopSpeed: 14
 --- !u!1 &1911034447
 GameObject:
   m_ObjectHideFlags: 0
@@ -17546,6 +17799,9 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 8171158353334016015, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
       insertIndex: 2
+      addedObject: {fileID: 1991562617}
+    - targetCorrespondingSourceObject: {fileID: 8171158353334016015, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
+      insertIndex: 3
       addedObject: {fileID: 1991562614}
     - targetCorrespondingSourceObject: {fileID: 8171158353334016015, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
       insertIndex: -1
@@ -17606,6 +17862,26 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LionTaskController
   lordLion: {fileID: 1991562615}
   lordLionNPC: {fileID: 1991562614}
+--- !u!114 &1991562617
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1991562613}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e985b4c450004f3697d2034846a21db, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPCAnimation
+  breatheStretchY: 0.04
+  breatheSpeed: 3
+  enableIdleFlip: 1
+  minFlipInterval: 2.5
+  maxFlipInterval: 6
+  pixelsPerUnit: 100
+  walkHopPixels: 2
+  walkHopSpeed: 14
 --- !u!4 &2002329348 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8171158353334016013, guid: 84535a21e4ab6412690b5fa8acc3908e, type: 3}
