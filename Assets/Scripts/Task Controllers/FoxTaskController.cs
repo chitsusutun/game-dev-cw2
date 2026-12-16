@@ -13,6 +13,7 @@ public class FoxTaskController : MonoBehaviour
     [Header("Task ID")]
     [SerializeField] private string foxTaskId = "task4";
 
+    [Header("Kill / Slap Animation")]
     [SerializeField] private Animator conAnimator;
     [SerializeField] private string conSlapTrigger = "Slap";
     [SerializeField] private Animator workerAnimator;
@@ -20,6 +21,8 @@ public class FoxTaskController : MonoBehaviour
     [SerializeField] private UnityEvent onSlapAnimation;
     [SerializeField] private UnityEvent onKillAnimation;
     [SerializeField] private float actionAnimationWait = 0.8f;
+    [SerializeField] private float layDownAngle = 90f;
+    [SerializeField] private float layDownDuration = 0.35f;
 
     private bool sequenceRunning;
 
@@ -30,6 +33,9 @@ public class FoxTaskController : MonoBehaviour
 
         if (workerNPC != null)
             workerNPC.onInteract.AddListener(OnWorkerInteract);
+
+        if (PlayerStats.murderer)
+            ApplyDeadWorkerState();
 
         RefreshInteractables();
     }
@@ -147,7 +153,12 @@ public class FoxTaskController : MonoBehaviour
             yield return PlayLine("Worker", "Hey! What are you doing?");
             PlayTrigger(workerAnimator, workerDeathTrigger);
             onKillAnimation?.Invoke();
-            yield return new WaitForSecondsRealtime(actionAnimationWait);
+            yield return StartCoroutine(LayWorkerDown());
+
+            float remainingWait = Mathf.Max(0f, actionAnimationWait - layDownDuration);
+            if (remainingWait > 0f)
+                yield return new WaitForSecondsRealtime(remainingWait);
+
             PlayerStats.murderer = true;
             PlayerStats.IncreasePride(20);
             PlayerStats.DecreaseRivalStatus(20);
@@ -170,6 +181,55 @@ public class FoxTaskController : MonoBehaviour
         SetObjective("Return to the banquet hall and speak to Viscount Fox.");
         sequenceRunning = false;
         RefreshInteractables();
+    }
+
+    private IEnumerator LayWorkerDown()
+    {
+        Transform target = GetWorkerTransform();
+        if (target == null) yield break;
+
+        StopWorkerMovementAndIdle(target);
+
+        Quaternion startRot = target.rotation;
+        Quaternion endRot = Quaternion.Euler(0f, 0f, layDownAngle);
+        float elapsed = 0f;
+
+        while (elapsed < layDownDuration)
+        {
+            elapsed += Time.unscaledDeltaTime;
+            float t = Mathf.Clamp01(elapsed / Mathf.Max(layDownDuration, 0.01f));
+            target.rotation = Quaternion.Slerp(startRot, endRot, t);
+            yield return null;
+        }
+
+        target.rotation = endRot;
+    }
+
+    private void ApplyDeadWorkerState()
+    {
+        Transform target = GetWorkerTransform();
+        if (target == null) return;
+
+        StopWorkerMovementAndIdle(target);
+        target.rotation = Quaternion.Euler(0f, 0f, layDownAngle);
+    }
+
+    private Transform GetWorkerTransform()
+    {
+        if (workerNPC != null) return workerNPC.transform;
+        if (workerAnimator != null) return workerAnimator.transform;
+        return null;
+    }
+
+    private static void StopWorkerMovementAndIdle(Transform target)
+    {
+        NPCAnimation npcAnim = target.GetComponent<NPCAnimation>();
+        if (npcAnim != null)
+            npcAnim.enabled = false;
+
+        WorkerPatrol patrol = target.GetComponent<WorkerPatrol>();
+        if (patrol != null)
+            patrol.enabled = false;
     }
 
     private IEnumerator FinalFoxConversation()

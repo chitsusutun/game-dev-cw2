@@ -8,6 +8,7 @@ public class WorkerPatrol : MonoBehaviour
     public bool isLookingAtPlayer { get; private set; }
 
     SpriteRenderer spriteRenderer;
+    Coroutine lookRoutine;
 
     void Awake()
     {
@@ -16,7 +17,21 @@ public class WorkerPatrol : MonoBehaviour
 
     void OnEnable()
     {
-        StartCoroutine(LookCycle());
+        if (lookRoutine != null)
+            StopCoroutine(lookRoutine);
+
+        lookRoutine = StartCoroutine(LookCycle());
+    }
+
+    void OnDisable()
+    {
+        if (lookRoutine != null)
+        {
+            StopCoroutine(lookRoutine);
+            lookRoutine = null;
+        }
+
+        isLookingAtPlayer = false;
     }
 
     IEnumerator LookCycle()

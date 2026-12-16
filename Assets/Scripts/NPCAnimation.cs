@@ -48,6 +48,18 @@ public class NPCAnimation : MonoBehaviour
     void LateUpdate()
     {
         Vector3 cleanPos = transform.position - new Vector3(0f, currentHopOffset, 0f);
+
+        // Pause breathing, hopping, and idle flipping while dialogue is open
+        if (DialogueManager.Instance != null && DialogueManager.Instance.IsDialogueOpen)
+        {
+            currentHopOffset = 0f;
+            transform.position = cleanPos;
+            transform.localScale = baseScale;
+            lastPos = cleanPos;
+            ScheduleNextFlip();
+            return;
+        }
+
         float speed = rb != null
             ? rb.linearVelocity.magnitude
             : (cleanPos - lastPos).magnitude / Mathf.Max(Time.deltaTime, 0.0001f);

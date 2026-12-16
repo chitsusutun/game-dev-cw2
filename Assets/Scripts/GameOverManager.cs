@@ -16,7 +16,7 @@ public class GameOverManager : MonoBehaviour
     public Button homeButton;
 
     [Header("Scene Settings")]
-    public string homeSceneName = "HomeScreen";
+    public string homeSceneName = "Home Screen";
 
     private GameModel model;
     private bool isGameOver;
@@ -43,9 +43,7 @@ public class GameOverManager : MonoBehaviour
         model = Schedule.GetModel<GameModel>();
     }
 
-    /// <summary>
     /// Shows Game Over with the supplied description and freezes gameplay.
-    /// </summary>
     public void TriggerGameOver(string reasonSubtitle)
     {
         if (isGameOver)
@@ -57,7 +55,15 @@ public class GameOverManager : MonoBehaviour
             subtitleText.text = reasonSubtitle;
 
         if (gameOverPanel != null)
+        {
             gameOverPanel.SetActive(true);
+
+            foreach (Transform child in gameOverPanel.transform)
+            {
+                child.gameObject.SetActive(true);
+            }
+        }
+            
 
         Time.timeScale = 0f;
 
@@ -68,17 +74,13 @@ public class GameOverManager : MonoBehaviour
             model.input.ChangeState(InputController.State.DialogControl);
     }
 
-    /// <summary>
     /// Call when a worker catches Con pickpocketing their ID in the alley.
-    /// </summary>
     public void TriggerAlleyPickpocketCaught()
     {
         TriggerGameOver(AlleyPickpocketDescription);
     }
 
-    /// <summary>
     /// Call when Con's lie is exposed during the Countess Swan task.
-    /// </summary>
     public void TriggerSwanTaskLieExposed()
     {
         TriggerGameOver(SwanTaskDescription);
@@ -89,8 +91,8 @@ public class GameOverManager : MonoBehaviour
         Time.timeScale = 1f;
         HomeScreenManager.ResetGameState();
 
-        if (!string.IsNullOrEmpty(homeSceneName))
-            SceneManager.LoadScene(homeSceneName);
+        // idk why this wouldn't work otherwise it kept doing it wrong unless its hardcoded
+        SceneManager.LoadScene("Home Screen");
     }
 
     private void OnDestroy()
