@@ -26,7 +26,7 @@ public class AlleyOpening : MonoBehaviour
     {
         "How I wish I could enter just one animalistocrat party.",
         "Listening to the lively music from the outside is enough to make a chicken run around like he's headless!",
-        "Only bigger animals are allowed into these parties as VIPs.",
+        "Only certain animals are allowed into these parties as VIPs.",
         "They don't even know how powerful I am!",
         "All I would have to do is find a way into this party, and then I could become what I've always known I am.",
         "An animalistocrat!"

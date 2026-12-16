@@ -24,11 +24,6 @@ public class PickpocketTarget : MonoBehaviour
     int failedAttempts;
     bool wasCaughtThisHold;
 
-    void Awake()
-    {
-        hasKeyCard = false;
-    }
-
     void Start()
     {
         failedAttempts = 0;
@@ -36,6 +31,10 @@ public class PickpocketTarget : MonoBehaviour
         interactableNPC = GetComponent<InteractableNPC>();
         model = Schedule.GetModel<GameModel>();
         GetComponent<CircleCollider2D>().isTrigger = true;
+
+        // Keep patrol stopped if loading a save where the key card was already stolen
+        if (hasKeyCard && patrol != null)
+            patrol.enabled = false;
     }
 
     bool IsPickpocketTaskActive()
@@ -102,9 +101,7 @@ public class PickpocketTarget : MonoBehaviour
                 if (remaining <= 0)
                 {
                     TaskListManager.Instance?.SetObjectiveText("");
-                    GameOverManager.Instance?.TriggerGameOver(
-                        "You were caught trying to pickpocket the worker too many times!"
-                    );
+                    GameOverManager.Instance?.TriggerAlleyPickpocketCaught();
                 }
                 else
                 {
@@ -124,6 +121,11 @@ public class PickpocketTarget : MonoBehaviour
             if (holdTimer >= holdDuration)
             {
                 hasKeyCard = true;
+
+                // Stop the worker patrol script once pickpocketing succeeds
+                if (patrol != null)
+                    patrol.enabled = false;
+
                 if (interactableNPC != null)
                     interactableNPC.canInteract = false;
 
