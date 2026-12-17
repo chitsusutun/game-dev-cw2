@@ -120,8 +120,8 @@ public class AlleyOpening : MonoBehaviour
         yield return ShowDialogueLine("Worker", "I hate my job!");
 
         yield return ShowDialogueLine(
-            "Con (Thought)",
-            "This animal is a worker at this party! I could use this to gain entry to the kitchen."
+            "Con",
+            "(Thought) This animal is a worker at this party! I could use this to gain entry to the kitchen."
         );
 
         DialogueManager.Instance.Hide();
